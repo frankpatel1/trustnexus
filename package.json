@@ -1,0 +1,14 @@
+{
+  "name": "trustnexus",
+  "version": "1.0.0",
+  "description": "TrustNexus Technologies - Enterprise Converged ELV Infrastructure",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "21st": "21st"
+  },
+  "devDependencies": {
+    "@21st-dev/cli": "^1.18.0"
+  }
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "file": "assets/the-data-downpour-precipitation-processing-system.mp4",
+  "media": "video",
+  "poster": "assets/the-data-downpour-precipitation-processing-system-poster.jpg",
+  "ref": "nasa:GSFC_20140128_GPM_m11431_PPS",
+  "title": "The Data Downpour: Precipitation Processing System",
+  "creator": "Robert Andreoli",
+  "creatorUrl": null,
+  "date": "2014-01-28",
+  "license": "public domain (NASA)",
+  "licenseCode": "pd",
+  "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "creditRequired": false,
+  "page": "https://images.nasa.gov/details/GSFC_20140128_GPM_m11431_PPS",
+  "via": "NASA Image and Video Library",
+  "video": "https://images-assets.nasa.gov/video/GSFC_20140128_GPM_m11431_PPS/GSFC_20140128_GPM_m11431_PPS~medium.mp4",
+  "width": 1280,
+  "height": 720,
+  "duration": 40,
+  "bytes": 10320648,
+  "credit": "\"The Data Downpour: Precipitation Processing System\" by Robert Andreoli, public domain (NASA), via NASA Image and Video Library",
+  "notes": [
+   "NASA footage is generally free of copyright in the US. Never use NASA logos or suggest NASA endorses the client; check the page for third-party material."
+  ],
+  "saved": "2026-10-21T10:50:18.539Z"
+ }
+]

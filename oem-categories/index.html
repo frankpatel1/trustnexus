@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tier-1 OEM Categories & Hardware Ecosystem | TrustNexus Technologies | Ahmedabad</title>
+  <meta name="description" content="Explore TrustNexus Technologies' Tier-1 OEM technology categories: Smart CCTV, Access Control, Fire & Life Safety, Network Infrastructure, and PSIM from global leaders Hikvision, Honeywell, Cisco, and CommScope.">
+  <link rel="canonical" href="https://trustnexus.in/oem-categories/">
+
+  <meta property="og:title" content="OEM Technology Categories | TrustNexus Technologies">
+  <meta property="og:description" content="Vendor-neutral engineering integration across global Tier-1 OEMs backed by 25-year warranties and AMC 2.0 lifecycle support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trustnexus.in/oem-categories/">
+  <meta property="og:image" content="https://trustnexus.in/assets/images/logo.png">
+
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/main.css">
+
+    <!-- FAQPage Structured Data (Schema.org / JSON-LD) -->
+  <script type="application/ld+json">
+  
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which OEM brands and product categories does TrustNexus supply and integrate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We integrate tier-one OEMs across five categories: Surveillance (Bosch, Honeywell, Hikvision, Pelco), Access (Honeywell, Spectra, eSSL), Fire & Life Safety (Siemens, Johnson Controls, Ravel, Agni), and Networking/Compute (Cisco, Dell, HPE, Lenovo, CommScope, Schneider)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are all supplied products genuine, OEM-authorized, and warranty-backed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every unit is sourced through authorized Indian distribution channels with verifiable serial numbers, valid GST invoicing, and full manufacturer warranty coverage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you select the right OEM tier for a facility’s budget and compliance needs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We match OEM tiers to your operational risk and audit requirements—for example, UL/EN-certified life safety and NDA-compliant cameras for pharma/BFSI, or cost-optimized enterprise models for warehousing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you mix multiple OEM brands within one unified VMS or access platform?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. By building on open ONVIF Profile S/G/T and OSDP v2 standards, we unify best-of-breed cameras, controllers, and sensors under one management interface."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are OEM RMAs and warranty replacements handled under AMC 2.0?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TrustNexus manages the entire RMA process end-to-end and deploys local standby spares from our Ahmedabad depot immediately so your facility never waits weeks for an OEM replacement."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* Category Filter Pills */
+    .oem-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 32px 0 44px;
+    }
+    .oem-pill {
+      font-family: var(--font-heading);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      color: var(--slate);
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .oem-pill:hover {
+      border-color: var(--blue);
+      color: var(--navy);
+      transform: translateY(-1px);
+    }
+    .oem-pill.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      transform: translateY(-1px);
+    }
+
+    /* OEM Category Cards Grid */
+    .oem-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    @media (min-width: 768px) {
+      .oem-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (min-width: 1080px) {
+      .oem-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .oem-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .oem-card:hover {
+      border-color: rgba(37, 99, 235, 0.6);
+      transform: translateY(-2px);
+    }
+
+    .oem-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .oem-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      background: rgba(37, 99, 235, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue-deep);
+    }
+    .oem-badge-cat {
+      font-family: var(--font-heading);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: var(--blue-deep);
+      background: rgba(37, 99, 235, 0.08);
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .oem-card h3 {
+      font-size: 1.28rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    .oem-card p {
+      font-size: 0.9rem;
+      color: #334155;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    /* Real OEM Logo Showcase */
+    .oem-logo-showcase {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 10px 12px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 6px;
+    }
+    .oem-brand-item {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 30px;
+      padding: 3px 8px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+    }
+    .oem-brand-item img {
+      max-height: 20px;
+      width: auto;
+      object-fit: contain;
+    }
+    .oem-tag-text {
+      font-family: var(--font-heading);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--navy);
+      padding: 3px 8px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .oem-specs-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: #1E293B;
+    }
+    .oem-specs-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.45;
+    }
+    .oem-specs-list li svg {
+      color: #1D4ED8;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .oem-card-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+    }
+
+    /* Comparison Table Matrix */
+    .comparison-table-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      overflow-x: auto;
+      margin-top: 36px;
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+    .comparison-table th {
+      background: #F8FAFC;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 18px 20px;
+      border-bottom: 2px solid var(--border-light);
+      font-family: var(--font-heading);
+    }
+    .comparison-table td {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-light);
+      color: #334155;
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .comparison-table tr:last-child td {
+      border-bottom: none;
+    }
+    .highlight-col {
+      background: rgba(37, 99, 235, 0.05);
+      color: var(--navy);
+      font-weight: 500;
+    }
+    .comp-badge-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #C2410C;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .comp-badge-nexus {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #1D4ED8;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body class="blueprint-bg">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+    <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="../" class="brand-link" aria-label="TrustNexus Technologies Home">
+        <!-- Brand Icon / Logo Badge -->
+        <div class="brand-logo-badge">
+          <img src="../assets/images/logo.png" alt="TrustNexus Technologies Logo" class="brand-logo-img" width="36" height="36">
+        </div>
+
+        <!-- Brand Name Only -->
+        <span class="brand-name">
+          Trust<span>Nexus</span> Technologies
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="../" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="../overview/" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Overview
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="dropdown-menu" role="menu">
+              <a href="../overview/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">Converged Architecture</span>
+                <span class="dropdown-desc">The 4-layer living building nervous system</span>
+              </a>
+              <a href="../leadership/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">Leadership & Heritage</span>
+                <span class="dropdown-desc">Founder & CEO Vipul Patel’s 24-year track record</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="../solutions/" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Solutions
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="dropdown-menu solutions-dropdown" role="menu">
+              <a href="../solutions/" class="dropdown-link" role="menuitem"><span class="dropdown-title">All Solutions</span><span class="dropdown-desc">Explore all five system disciplines</span></a>
+              <a href="../solutions/smart-cctv-ai/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">&#9656; Smart CCTV &amp; AI</span>
+              </a>
+              <a href="../solutions/access-control/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">&#9656; Access Control</span>
+              </a>
+              <a href="../solutions/fire-life-safety/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">&#9656; Fire &amp; Life Safety</span>
+              </a>
+              <a href="../solutions/network-it-infra/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">&#9656; Network &amp; IT Infra</span>
+              </a>
+              <a href="../solutions/amc-2-0/" class="dropdown-link" role="menuitem">
+                <span class="dropdown-title">&#9656; AMC 2.0 Support</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="../why-us/" class="nav-link">Why TrustNexus</a>
+          </li>
+          <li class="nav-item">
+            <a href="../oem-categories/" class="nav-link active">OEM Categories</a>
+          </li>
+          <li class="nav-item">
+            <a href="../track-record/" class="nav-link">Track Record</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header CTA -->
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <a href="../contact/" class="btn btn-primary btn-sm" id="headerSurveyCta">Request Site Survey</a>
+        <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+    <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <ul class="mobile-nav-list">
+      <li><a href="../" class="mobile-nav-link">Home</a></li>
+      <li>
+        <div class="mobile-dropdown-header"><span>Overview</span></div>
+        <ul class="mobile-sub-list">
+          <li><a href="../overview/" class="mobile-sub-link">▸ Converged Architecture</a></li>
+          <li><a href="../leadership/" class="mobile-sub-link">▸ Leadership (Vipul Patel)</a></li>
+        </ul>
+      </li>
+      <li>
+        <div class="mobile-dropdown-header">
+          <span>Solutions</span>
+        </div>
+        <ul class="mobile-sub-list">
+          <li><a href="../solutions/" class="mobile-sub-link">All Solutions</a></li>
+          <li><a href="../solutions/smart-cctv-ai/" class="mobile-sub-link">▸ Smart CCTV & AI</a></li>
+          <li><a href="../solutions/access-control/" class="mobile-sub-link">▸ Access Control</a></li>
+          <li><a href="../solutions/fire-life-safety/" class="mobile-sub-link">▸ Fire & Life Safety</a></li>
+          <li><a href="../solutions/network-it-infra/" class="mobile-sub-link">▸ Network & IT Infra</a></li>
+          <li><a href="../solutions/amc-2-0/" class="mobile-sub-link">▸ AMC 2.0 Support</a></li>
+        </ul>
+      </li>
+      <li><a href="../why-us/" class="mobile-nav-link">Why TrustNexus</a></li>
+      <li><a href="../oem-categories/" class="mobile-nav-link">OEM Categories</a></li>
+      <li><a href="../track-record/" class="mobile-nav-link">Track Record</a></li>
+      <li><a href="../contact/" class="mobile-nav-link">Request a Site Survey</a></li>
+    </ul>
+    <div style="margin-top: 24px; padding-top: 24px;">
+      <a href="tel:+919104801116" class="btn btn-primary" style="width: 100%; margin-bottom: 10px;">Call: +91 91048 01116</a>
+      
+    </div>
+  </div>
+
+<main id="main-content">
+    
+    <!-- Hero Banner with Live Telemetry -->
+    <section class="solution-hero-banner" aria-labelledby="oem-heading">
+      <div class="container">
+        <div class="hero-split-grid">
+          
+          <div class="hero-split-narrative">
+            <h1 id="oem-heading" class="hero-split-title">
+              The Right Technology, Engineered Into One Ecosystem
+            </h1>
+
+            <p class="hero-split-desc">
+              We select proven, battle-tested hardware from global Tier-1 original equipment manufacturers, integrate it into a unified digital nervous system, and back it with full pass-through warranties and 24/7 AMC 2.0 lifecycle maintenance.
+            </p>
+          </div>
+
+          <!-- Telemetry Metric Matrix (2x2) -->
+          <div class="hero-split-metrics" data-ui>
+            <div class="metric-tile">
+              <div class="metric-val">100%</div>
+              <div class="metric-label">Certified Tier-1 OEMs</div>
+              <div class="metric-sub">Zero Grey-Market Hardware</div>
+            </div>
+
+            <div class="metric-tile">
+              <div class="metric-val">25 Yrs</div>
+              <div class="metric-label">Cabling Warranty</div>
+              <div class="metric-sub">CommScope Systimax Partner</div>
+            </div>
+
+            <div class="metric-tile">
+              <div class="metric-val">Zero</div>
+              <div class="metric-label">Vendor Finger-Pointing</div>
+              <div class="metric-sub">Single Point of Ownership</div>
+            </div>
+
+            <div class="metric-tile">
+              <div class="metric-val">&lt; 2h</div>
+              <div class="metric-label">Hot-Spare Dispatch</div>
+              <div class="metric-sub">Ahmedabad Command</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OEM Technology Categories -->
+    <section class="section-padding">
+      <div class="container">
+        
+        <div class="text-center" style="max-width: 760px; margin: 0 auto;">
+          <span class="tech-badge">CLASSIFIED HARDWARE TAXONOMY</span>
+          <h2 style="font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--navy); margin-top: 10px;">
+            Engineered OEM Infrastructure Pillars
+          </h2>
+          <p style="color: var(--slate); font-size: 1.05rem; margin-top: 8px;">
+            Explore our curated technology domains. Every device is tested in our Ahmedabad staging lab for firmware stability, thermal durability, and open-protocol API compliance before deployment.
+          </p>
+        </div>
+
+        <!-- Grid of OEM Categories -->
+        <div class="oem-grid" id="oemGrid" style="margin-top: 36px;">
+          
+          <!-- Pillar 1: CCTV & AI -->
+          <article class="oem-card" data-domain="cctv">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+              </div>
+              <span class="oem-badge-cat">VISION AI</span>
+            </div>
+            <h3>Smart CCTV &amp; Edge-AI Analytics</h3>
+            <p>
+              Ultra-low-light DarkFighter sensors, ATEX explosion-proof PTZs, and thermal perimeter radar integrated with neural edge analytics engines.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Surveillance OEM Brands">
+              <span class="oem-brand-item" title="Hikvision"><img src="../assets/images/logos/oem-partners/surveillance/hikvision.jpg" alt="Hikvision Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Honeywell"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Bosch"><img src="../assets/images/logos/oem-partners/surveillance/bosch.jpg" alt="Bosch Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="CP Plus"><img src="../assets/images/logos/oem-partners/surveillance/cp-plus.jpg" alt="CP Plus Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Dahua"><img src="../assets/images/logos/oem-partners/surveillance/dahua.jpg" alt="Dahua Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Pelco"><img src="../assets/images/logos/oem-partners/surveillance/pelco.jpg" alt="Pelco Logo" loading="lazy"></span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>H.265+ Smart Codec saving 65% bandwidth &amp; storage</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>ANPR license plate recognition with 99.2% accuracy</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>ONVIF Profile S, G, and T open-standard compliance</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
+              <a href="../solutions/smart-cctv-ai/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
+            </div>
+          </article>
+
+          <!-- Pillar 2: Access & Biometrics -->
+          <article class="oem-card" data-domain="access">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <span class="oem-badge-cat">ZERO-TRUST</span>
+            </div>
+            <h3>Enterprise Access Control &amp; Speed Gates</h3>
+            <p>
+              Touchless 3D facial speed gates, OSDP v2 encrypted badge readers, mantrap airlocks, and integrated fire alarm egress release hardware.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Access Control OEM Brands">
+              <span class="oem-brand-item" title="eSSL"><img src="../assets/images/logos/oem-partners/access-control/essl.jpg" alt="eSSL Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Spectra"><img src="../assets/images/logos/oem-partners/access-control/spectra.jpg" alt="Spectra Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Honeywell Pro-Watch"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
+              <span class="oem-tag-text">HID Global</span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>0.7s throughput per employee via structured 3D light</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Encrypted AES-128 cryptographic OSDP communication</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Failsafe fire alarm relay interlock for immediate egress</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
+              <a href="../solutions/access-control/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Fire & Life Safety -->
+          <article class="oem-card" data-domain="fire">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>
+              </div>
+              <span class="oem-badge-cat">LIFE SAFETY</span>
+            </div>
+            <h3>Addressable Fire Detection &amp; Gas Suppression</h3>
+            <p>
+              UL-listed and EN-54 certified addressable fire alarm panels, VESDA early aspirating smoke detectors, and clean-agent server room suppression.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Fire & Life Safety OEM Brands">
+              <span class="oem-brand-item" title="Johnson Controls"><img src="../assets/images/logos/oem-partners/life-safety/johnson-controls.jpg" alt="Johnson Controls Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Siemens"><img src="../assets/images/logos/oem-partners/life-safety/siemens.jpg" alt="Siemens Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Agni"><img src="../assets/images/logos/oem-partners/life-safety/agni.jpg" alt="Agni Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Ravel"><img src="../assets/images/logos/oem-partners/life-safety/ravel.jpg" alt="Ravel Logo" loading="lazy"></span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Sub-second early warning aspirating smoke detection</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Zero-residue clean-agent gas suppression (NOVEC 1230 / FM-200)</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Full NFPA 72 &amp; National Building Code (NBC) compliance</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
+              <a href="../solutions/fire-life-safety/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
+            </div>
+          </article>
+
+          <!-- Pillar 4: Network & Cabling -->
+          <article class="oem-card" data-domain="network">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </div>
+              <span class="oem-badge-cat">GIGABIT BACKBONE</span>
+            </div>
+            <h3>Structured Cabling &amp; 90W PoE++ Switches</h3>
+            <p>
+              10G Category 6A shielded cabling, multi-strand single-mode optical fiber rings, and hardened industrial PoE switches powering modern ELV edge devices.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Networking OEM Brands">
+              <span class="oem-brand-item" title="CommScope"><img src="../assets/images/logos/oem-partners/networking-compute/commscope.jpg" alt="CommScope Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Cisco"><img src="../assets/images/logos/oem-partners/networking-compute/cisco.jpg" alt="Cisco Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Schneider"><img src="../assets/images/logos/oem-partners/networking-compute/schneider.jpg" alt="Schneider Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="D-Link"><img src="../assets/images/logos/oem-partners/networking-compute/d-link.jpg" alt="D-Link Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Dell"><img src="../assets/images/logos/oem-partners/networking-compute/dell.jpg" alt="Dell Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="HPE"><img src="../assets/images/logos/oem-partners/networking-compute/hpe.jpg" alt="HPE Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Lenovo"><img src="../assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo Logo" loading="lazy"></span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>25-year manufacturer system pass-through warranty</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>100% channel link testing verified via Fluke DTX analyzers</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>IEEE 802.3bt Type 4 PoE delivering up to 90W per port</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: Up to 25 Years</span>
+              <a href="../solutions/network-it-infra/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
+            </div>
+          </article>
+
+          <!-- Pillar 5: Voice & Public Address -->
+          <article class="oem-card" data-domain="fire">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+              </div>
+              <span class="oem-badge-cat">EMERGENCY VOICE</span>
+            </div>
+            <h3>Public Address &amp; Voice Alarm (PA/VA)</h3>
+            <p>
+              EN 54-16 certified digital IP public address systems with intelligible multi-zone paging, ambient noise sensing, and automated disaster evacuation broadcasts.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Voice Alarm OEM Brands">
+              <span class="oem-brand-item" title="Bosch Security"><img src="../assets/images/logos/oem-partners/surveillance/bosch.jpg" alt="Bosch Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Johnson Controls"><img src="../assets/images/logos/oem-partners/life-safety/johnson-controls.jpg" alt="Johnson Controls Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Honeywell Morley"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Siemens"><img src="../assets/images/logos/oem-partners/life-safety/siemens.jpg" alt="Siemens Logo" loading="lazy"></span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Clear voice intelligibility (STI &gt; 0.55) across industrial noisy zones</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Automated life-safety voice overrides during fire triggers</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>IP-networked digital amplifier banks with N+1 standby backup</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: 3 Years</span>
+              <a href="../contact/" style="color: var(--blue-deep); font-weight: 700;">Request Audit →</a>
+            </div>
+          </article>
+
+          <!-- Pillar 6: PSIM & Command -->
+          <article class="oem-card" data-domain="psim">
+            <div class="oem-card-header">
+              <div class="oem-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <span class="oem-badge-cat">UNIFIED PSIM</span>
+            </div>
+            <h3>Command Center Videowall &amp; PSIM Software</h3>
+            <p>
+              Single-glass situational awareness platforms aggregating CCTV, fire alarms, access control, and HVAC telemetry into an actionable graphical dashboard.
+            </p>
+            <div class="oem-logo-showcase" aria-label="Command Center OEM Brands">
+              <span class="oem-brand-item" title="Schneider EcoStruxure"><img src="../assets/images/logos/oem-partners/networking-compute/schneider.jpg" alt="Schneider Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Honeywell EBI"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Cisco Core"><img src="../assets/images/logos/oem-partners/networking-compute/cisco.jpg" alt="Cisco Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Dell EMC Servers"><img src="../assets/images/logos/oem-partners/networking-compute/dell.jpg" alt="Dell Logo" loading="lazy"></span>
+              <span class="oem-brand-item" title="Lenovo ThinkSystem"><img src="../assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo Logo" loading="lazy"></span>
+            </div>
+            <ul class="oem-specs-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Zero-latency event correlation and automated standard operating procedures</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Ultra-narrow bezel 4K videowall matrix controllers</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>BACnet, Modbus, and OPC Unified Architecture gateway drivers</span>
+              </li>
+            </ul>
+            <div class="oem-card-footer">
+              <span style="color: var(--slate);">Warranty: Software SLA</span>
+              <a href="../solutions/amc-2-0/" style="color: var(--blue-deep); font-weight: 700;">Explore Support →</a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Vendor-Neutral Comparison Section -->
+    <section class="section-padding" style="background: #FFFFFF;">
+      <div class="container">
+        
+        <div class="text-center" style="max-width: 760px; margin: 0 auto;">
+          <span class="tech-badge">VENDOR-NEUTRAL ADVANTAGE</span>
+          <h2 style="font-size: clamp(1.8rem, 3vw, 2.3rem); color: var(--navy); margin-top: 10px;">
+            Why Hardware Integration Trumps Box Suppliers
+          </h2>
+          <p style="color: var(--slate); font-size: 1rem; margin-top: 6px;">
+            A comparison of purchasing commodity OEM boxes from trading distributors versus engineering a cohesive living nervous system with TrustNexus.
+          </p>
+        </div>
+
+        <div class="comparison-table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th style="width: 26%;">Evaluation Metric</th>
+                <th style="width: 37%;">Commodity Box Supplier</th>
+                <th style="width: 37%;" class="highlight-col">TrustNexus Converged Integrator</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Product Recommendation</strong></td>
+                <td>
+                  <div class="comp-badge-box">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    Margin Bias
+                  </div>
+                  <div>Pushes whatever brand carries the highest trade margin or surplus warehouse clearance stock.</div>
+                </td>
+                <td class="highlight-col">
+                  <div class="comp-badge-nexus">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Objective Selection
+                  </div>
+                  <div>Selects technology strictly based on ambient facility conditions (lux levels, ATEX, cleanroom air pressure).</div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Warranty Accountability</strong></td>
+                <td>
+                  <div class="comp-badge-box">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    Manufacturer Helpline Trap
+                  </div>
+                  <div>Passes the blame to the OEM during failures. "Contact the manufacturer toll-free helpline."</div>
+                </td>
+                <td class="highlight-col">
+                  <div class="comp-badge-nexus">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Single Point of Ownership
+                  </div>
+                  <div>Single point of ownership. We handle the full RMA process and install temporary staging hot-spares.</div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Engineering Verification</strong></td>
+                <td>
+                  <div class="comp-badge-box">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    Uncertified Handover
+                  </div>
+                  <div>Hands over boxes without testing. No channel certification or baseline optical noise checks.</div>
+                </td>
+                <td class="highlight-col">
+                  <div class="comp-badge-nexus">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    100% Calibrated Handover
+                  </div>
+                  <div>100% channel Fluke test logs, OTDR loss reports, and CAD as-built schematics handed over to client.</div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Interoperability</strong></td>
+                <td>
+                  <div class="comp-badge-box">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    Disjointed Apps
+                  </div>
+                  <div>Disjointed standalone apps for CCTV, fire, and access that cannot cross-communicate during emergencies.</div>
+                </td>
+                <td class="highlight-col">
+                  <div class="comp-badge-nexus">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Converged PSIM Plane
+                  </div>
+                  <div>Unified single-glass PSIM integration ensuring automated fire door releases and immediate emergency lockdowns.</div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Emergency SLA</strong></td>
+                <td>
+                  <div class="comp-badge-box">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    48–72 Hour Wait
+                  </div>
+                  <div>No guaranteed field response. 48–72 hour delays while your security system remains blind.</div>
+                </td>
+                <td class="highlight-col">
+                  <div class="comp-badge-nexus">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Contracted &lt; 2h Dispatch
+                  </div>
+                  <div>Contracted &lt; 2-hour physical dispatch across Ahmedabad and 4–6 hours statewide.</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+            <!-- SECTION: Interactive Technical FAQ Accordion -->
+    <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading" id="faq">
+      <div class="container">
+        <div style="max-width: 760px; margin: 0 auto 36px; text-align: center;">
+          <h2 id="faq-heading" style="color: var(--navy);">Frequently Asked Questions</h2>
+          <p style="font-size: 1rem; color: var(--slate); margin-top: 6px;">
+            Answers on authorized OEM partnerships, warranty authenticity, multi-brand interoperability, and RMA handling.
+          </p>
+        </div>
+
+        <div class="home-faq-content-column">
+          <div class="faq-filter-bar home-faq-tabs" role="group" aria-label="Filter frequently asked questions by topic">
+            <button class="faq-category-btn active" type="button" data-filter="all" aria-pressed="true" aria-controls="home-faq-list">All Questions</button>
+            <button class="faq-category-btn" type="button" data-filter="integration" aria-pressed="false" aria-controls="home-faq-list">Systems &amp; Integration</button>
+            <button class="faq-category-btn" type="button" data-filter="support" aria-pressed="false" aria-controls="home-faq-list">Service &amp; SLAs</button>
+            <button class="faq-category-btn" type="button" data-filter="planning" aria-pressed="false" aria-controls="home-faq-list">Planning &amp; Surveys</button>
+          </div>
+
+          <div class="faq-accordion-21st home-faq-list" id="home-faq-list">
+          <!-- FAQ 1 -->
+          <div class="faq-item-21st active" data-category="integration">
+            <button class="faq-trigger-21st" type="button" aria-expanded="true">
+              <span>Which OEM brands and product categories does TrustNexus supply and integrate?</span>
+              <div class="faq-icon-wrapper" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
+              </div>
+            </button>
+            <div class="faq-content-21st">
+              <div class="faq-content-inner">
+                <p>
+                  We integrate tier-one OEMs across five categories: <strong>Surveillance</strong> (Bosch, Honeywell, Hikvision, Pelco), <strong>Access</strong> (Honeywell, Spectra, eSSL), <strong>Fire &amp; Life Safety</strong> (Siemens, Johnson Controls, Ravel, Agni), and <strong>Networking/Compute</strong> (Cisco, Dell, HPE, Lenovo, CommScope, Schneider).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item-21st" data-category="integration">
+            <button class="faq-trigger-21st" type="button" aria-expanded="false">
+              <span>Are all supplied products genuine, OEM-authorized, and warranty-backed?</span>
+              <div class="faq-icon-wrapper" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
+              </div>
+            </button>
+            <div class="faq-content-21st">
+              <div class="faq-content-inner">
+                <p>
+                  <strong>Yes.</strong> Every unit is sourced through authorized Indian distribution channels with verifiable serial numbers, valid GST invoicing, and full manufacturer warranty coverage.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item-21st" data-category="planning">
+            <button class="faq-trigger-21st" type="button" aria-expanded="false">
+              <span>How do you select the right OEM tier for a facility’s budget and compliance needs?</span>
+              <div class="faq-icon-wrapper" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
+              </div>
+            </button>
+            <div class="faq-content-21st">
+              <div class="faq-content-inner">
+                <p>
+                  We match OEM tiers to your operational risk and audit requirements—for example, UL/EN-certified life safety and NDA-compliant cameras for pharma/BFSI, or cost-optimized enterprise models for warehousing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item-21st" data-category="integration">
+            <button class="faq-trigger-21st" type="button" aria-expanded="false">
+              <span>Can you mix multiple OEM brands within one unified VMS or access platform?</span>
+              <div class="faq-icon-wrapper" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
+              </div>
+            </button>
+            <div class="faq-content-21st">
+              <div class="faq-content-inner">
+                <p>
+                  Yes. By building on open <strong>ONVIF Profile S/G/T</strong> and <strong>OSDP v2</strong> standards, we unify best-of-breed cameras, controllers, and sensors under one management interface.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item-21st" data-category="support">
+            <button class="faq-trigger-21st" type="button" aria-expanded="false">
+              <span>How are OEM RMAs and warranty replacements handled under AMC 2.0?</span>
+              <div class="faq-icon-wrapper" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
+              </div>
+            </button>
+            <div class="faq-content-21st">
+              <div class="faq-content-inner">
+                <p>
+                  TrustNexus manages the entire RMA process end-to-end and deploys local standby spares from our Ahmedabad depot immediately so your facility never waits weeks for an OEM replacement.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- Closing Call to Action Band -->
+    <section class="section-padding-sm" style="background: var(--navy); color: #FFFFFF; text-align: center;">
+      <div class="container" style="max-width: 800px;">
+        <span class="tech-badge" style="background: rgba(37, 99, 235, 0.15); color: var(--blue); border-color: rgba(37, 99, 235, 0.3);">
+          TRUSTED TECHNOLOGY INTEGRATION
+        </span>
+        <h2 style="color: #FFFFFF; font-size: clamp(1.8rem, 3.2vw, 2.4rem); margin-top: 14px; margin-bottom: 12px;">
+          Looking for a Trusted Technology Integration Partner?
+        </h2>
+        <p style="color: #94A3B8; font-size: 1.05rem; line-height: 1.6; margin-bottom: 18px;">
+          TrustNexus Technologies brings intelligent security, access control, fire and life safety, networking, and proactive maintenance together to support secure, connected, and reliable facilities.
+        </p>
+        <p style="color: #CBD5E1; font-size: 0.98rem; line-height: 1.6; margin-bottom: 24px;">
+          Whether you are planning a new installation, upgrading existing systems, or improving infrastructure reliability, our team can help you explore a suitable solution.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px;">
+
+          <a href="../contact/" class="btn btn-orange btn-lg">Request an Engineering Site Survey</a>
+          <a href="../track-record/" class="btn btn-secondary btn-lg">Explore Client Track Record →</a>
+        </div>
+        <p style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--blue); margin: 0; letter-spacing: 0.04em;">
+          TrustNexus Technologies • Connecting Trust. Powering Tomorrow.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pushpin tear footer -->
+      <footer class="pushpin-footer" role="contentinfo" data-pushpin-footer>
+    <div class="pushpin-footer__sheet">
+      <div class="pushpin-footer__inner">
+        <div class="pushpin-footer__top">
+          <div>
+            <a class="pushpin-footer__brand" href="../index.html" aria-label="TrustNexus Technologies home">
+              <img src="../assets/images/logo.png" alt="" width="46" height="46" loading="lazy">
+              <span><strong>Trust<span>Nexus</span> Technologies</strong><small>CONNECTED FACILITY INFRASTRUCTURE</small></span>
+            </a>
+            <p class="pushpin-footer__intro">One accountable partner for connected enterprise infrastructure—from system design and integration to lifecycle support.</p>
+          </div>
+          <a class="pushpin-footer__survey" href="../contact/">Plan a Site Survey <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="pushpin-footer__columns">
+          <nav class="pushpin-footer__column" aria-label="Solutions">
+            <h2>Solutions</h2>
+            <ul class="pushpin-footer__links">
+              <li><a href="../solutions/smart-cctv-ai/">Smart CCTV &amp; AI</a></li>
+              <li><a href="../solutions/access-control/">Access Control</a></li>
+              <li><a href="../solutions/fire-life-safety/">Fire &amp; Life Safety</a></li>
+              <li><a href="../solutions/network-it-infra/">Network &amp; IT Infrastructure</a></li>
+              <li><a href="../solutions/amc-2-0/">AMC 2.0 Support</a></li>
+            </ul>
+          </nav>
+
+          <nav class="pushpin-footer__column" aria-label="Company">
+            <h2>Company</h2>
+            <ul class="pushpin-footer__links">
+              <li><a href="../overview/">Overview</a></li>
+              <li><a href="../why-us/">Why TrustNexus</a></li>
+              <li><a href="../oem-categories/">OEM Categories</a></li>
+              <li><a href="../track-record/">Track Record</a></li>
+              <li><a href="../leadership/">Leadership</a></li>
+              <li><a href="../engineering-governance/">Engineering Governance</a></li>
+            </ul>
+          </nav>
+
+          <div class="pushpin-footer__column pushpin-footer__contact">
+            <h2>Talk to an engineer</h2>
+            <p class="pushpin-footer__availability"><i aria-hidden="true"></i> Ahmedabad HQ · Gujarat coverage</p>
+            <address>114, 1st Floor, Shree Tapasvi Icon, Hathijan Circle, SP Ring Road, Ahmedabad, Gujarat 382445</address>
+            <div class="pushpin-footer__contact-line"><a href="tel:+919104801116">+91 91048 01116</a></div>
+            <div class="pushpin-footer__contact-line">
+              <a href="mailto:info@trustnexustechnologies.com">info@trustnexustechnologies.com</a>
+              <button class="pushpin-footer__copy" type="button" data-copy-email="info@trustnexustechnologies.com" aria-label="Copy contact email">Copy</button>
+            </div>
+            <p class="pushpin-footer__feedback" data-footer-feedback role="status" aria-live="polite"></p>
+            <nav class="pushpin-footer__socials" aria-label="Social media">
+              <a href="https://www.linkedin.com/company/trustnexus-technologies" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="https://x.com/trustnexus" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+              <a href="https://instagram.com/trustnexus" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+              <a href="https://youtube.com/@trustnexus" target="_blank" rel="noopener noreferrer" aria-label="YouTube">yt</a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="pushpin-footer__time">
+          <span>LOCAL TIME · AHMEDABAD</span>
+          <time data-site-clock aria-label="Current time in Ahmedabad">--:--</time>
+          <span>INDIA STANDARD TIME</span>
+        </div>
+      </div>
+      <div class="pushpin-footer__tear" aria-hidden="true"></div>
+      <button class="pushpin-footer__pin" type="button" data-rerip-footer aria-pressed="false" aria-label="Refresh the torn paper edge" title="Refresh the torn paper edge"></button>
+      <span class="pushpin-footer__sr-only" data-tear-feedback aria-live="polite"></span>
+    </div>
+
+    <div class="pushpin-footer__paper">
+      <div class="pushpin-footer__paper-inner">
+        <span class="pushpin-footer__paper-brand">TN // ENGINEERED FOR UPTIME</span>
+        <span class="pushpin-footer__copyright">&copy; 2026 TrustNexus Technologies. All rights reserved.</span>
+        <nav class="pushpin-footer__legal" aria-label="Legal and support">
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+          <a href="../engineering-governance/">Governance</a>
+          <a href="../contact/">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-floating-bar" role="complementary" aria-label="Mobile quick actions">
+    <a href="tel:+919104801116" style="color: #60A5FA; font-weight: 600;" class="mobile-floating-btn secondary">Call HQ</a>
+    <a href="../contact/" class="mobile-floating-btn primary">Request a Site Survey</a>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top of page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/interactive.js"></script>
+  <script>
+    function filterOEM(domain, btn) {
+      document.querySelectorAll('.oem-pill').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      const cards = document.querySelectorAll('#oemGrid .oem-card');
+      cards.forEach(card => {
+        if (domain === 'all' || card.getAttribute('data-domain') === domain) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
