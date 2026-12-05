@@ -153,7 +153,7 @@
             Connect directly with our Ahmedabad engineering team about your facility, project scope or support needs.
           </p>
           <div class="contact-hero-actions">
-            <a class="contact-hero-primary" href="mailto:info@trustnexustechnologies.com">Email the Engineering Team <span aria-hidden="true">→</span></a>
+            <a class="contact-hero-primary" href="#contact-inquiry">Start a project enquiry <span aria-hidden="true">→</span></a>
             <a class="contact-hero-secondary" href="tel:+919104801116">Call +91 91048 01116</a>
           </div>
         </div>
@@ -194,6 +194,57 @@
         </div>
       </div>
     </section>
+
+    <section class="section-padding contact-inquiry-section" id="contact-inquiry" aria-labelledby="contact-inquiry-heading">
+      <div class="container contact-inquiry-grid">
+        <div class="contact-inquiry-copy">
+          <p class="solutions-hub-eyebrow"><span aria-hidden="true"></span> PROJECT ENQUIRY</p>
+          <h2 id="contact-inquiry-heading">Tell us about your facility.</h2>
+          <p>Share the basics and our Ahmedabad engineering team can follow up about your project scope, site survey or support needs.</p>
+          <p class="contact-inquiry-privacy" id="contact-inquiry-privacy">
+            This form prepares an email draft in your email app. Your details are not sent by this website; review the draft and send it when ready.
+          </p>
+        </div>
+
+        <form class="contact-inquiry-form" id="contactInquiryForm" aria-labelledby="contact-inquiry-heading" aria-describedby="contact-inquiry-privacy" action="mailto:info@trustnexustechnologies.com" method="post" enctype="text/plain">
+          <div class="contact-inquiry-fields">
+            <div class="contact-inquiry-field">
+              <label for="contact-inquiry-name">Name <span aria-hidden="true">*</span></label>
+              <input id="contact-inquiry-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="contact-inquiry-field">
+              <label for="contact-inquiry-email">Email address <span aria-hidden="true">*</span></label>
+              <input id="contact-inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="contact-inquiry-field">
+              <label for="contact-inquiry-phone">Phone number <span class="contact-inquiry-optional">(optional)</span></label>
+              <input id="contact-inquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+            </div>
+            <div class="contact-inquiry-field">
+              <label for="contact-inquiry-service">Area of interest <span class="contact-inquiry-optional">(optional)</span></label>
+              <select id="contact-inquiry-service" name="service">
+                <option value="">Select a service</option>
+                <option>Integrated ELV infrastructure</option>
+                <option>Smart CCTV &amp; AI</option>
+                <option>Access control</option>
+                <option>Fire &amp; life safety</option>
+                <option>Network &amp; IT infrastructure</option>
+                <option>AMC 2.0 support</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="contact-inquiry-field contact-inquiry-field-full">
+              <label for="contact-inquiry-message">Project or support details <span aria-hidden="true">*</span></label>
+              <textarea id="contact-inquiry-message" name="message" rows="5" minlength="10" maxlength="2000" required></textarea>
+            </div>
+          </div>
+          <button class="contact-hero-primary contact-inquiry-submit" type="submit">Prepare email enquiry <span aria-hidden="true">→</span></button>
+          <p class="contact-inquiry-status" id="contactInquiryStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+          <p class="contact-inquiry-fallback">If your email app does not open, <a href="mailto:info@trustnexustechnologies.com">email the engineering team directly</a>.</p>
+        </form>
+      </div>
+    </section>
+
         <!-- SECTION: Interactive Technical FAQ Accordion -->
     <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading" id="faq">
       <div class="container">
@@ -216,7 +267,7 @@
           <!-- FAQ 1 -->
           <div class="faq-item-21st active" data-category="planning">
             <button class="faq-trigger-21st" type="button" aria-expanded="true">
-              <span>What happens after I submit a site survey or consultation request?</span>
+              <span>What happens after I send a site survey or consultation enquiry?</span>
               <div class="faq-icon-wrapper" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
               </div>

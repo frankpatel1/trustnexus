@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "project": {
+    "name": "trustnexus",
+    "productType": "B2B corporate website for enterprise facility infrastructure",
+    "stack": ["HTML5", "CSS3", "Vanilla JavaScript"]
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [
+      "assets"
+    ],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "light",
+    "colors": {
+      "primary": "#2563EB",
+      "secondary": "#C2410C",
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#0F172A",
+      "navy": "#07192C"
+    },
+    "typography": {
+      "body": "Manrope",
+      "heading": "Manrope"
+    },
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "comfortable"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": [
+      "Responsive dropdown navigation with a mobile drawer",
+      "Two-column enterprise hero with a facility image and dual calls to action",
+      "Verified operational metrics in a horizontal KPI strip",
+      "Responsive service and discipline card grids with restrained hover feedback",
+      "Responsive OEM and client logo grids",
+      "Scrollable, keyboard-focusable engineering comparison table",
+      "Interactive exploded-stack visualizer with selectable architecture tiers and a live inspector",
+      "Track-record cards with sector tags, project scope and OEM summaries",
+      "Multi-column contact footer and a direct, high-contrast CTA",
+      "Polite loading status, scroll reveals and counters that respect reduced motion",
+      "Single-open FAQ accordion with category filters",
+      "Industry selector cards linked to representative sector deployments",
+      "Blog and insights resource cards linked to existing architecture, governance, and track-record content",
+      "Careers contact CTA that invites enquiries without implying open roles"
+    ]
+  },
+  "constraints": {
+    "must": [
+      "Keep implementations compatible with the existing static HTML, CSS, and vanilla JavaScript stack",
+      "Preserve the TrustNexus blue, navy, and orange palette and existing business copy",
+      "Keep navigation and accordions keyboard-accessible and responsive"
+    ],
+    "avoid": [
+      "Migrating to React, Tailwind, or shadcn unless explicitly requested",
+      "Inventing customer metrics, performance claims, or content"
+    ]
+  },
+  "decisions": [
+    "Adapt useful 21st.dev patterns to the existing static-site structure instead of installing React components. Preserve the TrustNexus palette and content, favor responsive grids and clear hierarchy, and keep interactive elements accessible with reduced-motion support."
+  ],
+  "evidence": [
+    "https://21st.dev/@shadcnblockscom/components/shadcnblocks-com-navbar1",
+    "https://21st.dev/@uniquesonu/components/hero-section-enterprise-ready-landing-page-hero-with-dual-ctas",
+    "https://21st.dev/@shadcnspace/components/statistics-02",
+    "https://21st.dev/@shadcnblockscom/components/faq3",
+    "https://21st.dev/@ravikatiyar162/components/service-grid",
+    "https://21st.dev/@shadcnblockscom/components/casestudy-5",
+    "https://21st.dev/@olewandowski1/components/comparison-3",
+    "https://21st.dev/@shadcnui-blocks/components/logo-cloud-09",
+    "https://21st.dev/@shadcnspace/components/footer-01",
+    "https://21st.dev/@sarat-asymmetrica/components/loader",
+    "https://21st.dev/@abhishek-mallick/components/stack",
+    "https://21st.dev/@hello_54e122be/components/hairline-exploded",
+    "https://21st.dev/@shadcnspace/components/blog-01",
+    "https://21st.dev/@shaban/components/team-2",
+    "https://21st.dev/@mohammadshehadeh/components/feature-08"
+  ],
+  "generatedAt": "2026-12-05T05:46:03.405Z"
+}

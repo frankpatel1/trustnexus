@@ -93,13 +93,17 @@ const server = http.createServer((req, res) => {
         <!DOCTYPE html>
         <html>
         <head><title>404 Not Found | TrustNexus</title><link rel="stylesheet" href="/assets/css/main.css"></head>
-        <body class="blueprint-bg" style="display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;">
-          <div class="blueprint-card corner-brackets" style="max-width:500px;margin:20px;">
+        <body class="blueprint-bg not-found-page">
+          <main class="blueprint-card corner-brackets not-found-card">
             <span class="tech-badge alert">ERROR 404 // NODE NOT FOUND</span>
             <h1 style="font-size:2rem;margin:12px 0;">Page Not Found</h1>
             <p>The requested facility path does not exist in the routing table.</p>
-            <div style="margin-top:20px;"><a href="/" class="btn btn-primary btn-sm">Return to Command Home</a></div>
-          </div>
+            <nav class="not-found-actions" aria-label="Page recovery links">
+              <a href="/" class="btn btn-primary btn-sm">Return to Command Home</a>
+              <a href="/solutions/" class="btn btn-outline-blue btn-sm">Explore Solutions</a>
+              <a href="/contact/" class="btn btn-outline-blue btn-sm">Contact TrustNexus</a>
+            </nav>
+          </main>
         </body>
         </html>
       `);

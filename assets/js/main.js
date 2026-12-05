@@ -41,6 +41,52 @@
     });
   }
 
+  // --- Contact enquiry email draft ---
+  const contactInquiryForm = document.getElementById('contactInquiryForm');
+  if (contactInquiryForm) {
+    contactInquiryForm.addEventListener('focusin', function () {
+      document.body.classList.add('contact-inquiry-focused');
+    });
+
+    contactInquiryForm.addEventListener('focusout', function (event) {
+      const nextTarget = event.relatedTarget;
+      if (!(nextTarget instanceof Node) || !contactInquiryForm.contains(nextTarget)) {
+        document.body.classList.remove('contact-inquiry-focused');
+      }
+    });
+
+    contactInquiryForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!contactInquiryForm.reportValidity()) return;
+
+      const formData = new FormData(contactInquiryForm);
+      const formValue = function (name) {
+        const value = formData.get(name);
+        return typeof value === 'string' ? value.trim() : '';
+      };
+      const emailBody = encodeURIComponent(
+        `Name: ${formValue('name')}\n` +
+        `Email: ${formValue('email')}\n` +
+        `Phone: ${formValue('phone') || 'Not provided'}\n` +
+        `Area of interest: ${formValue('service') || 'Not selected'}\n\n` +
+        `Project or support details:\n${formValue('message')}`
+      );
+      const emailSubject = encodeURIComponent('TrustNexus website enquiry');
+      const mailtoUrl = `mailto:info@trustnexustechnologies.com?subject=${emailSubject}&body=${emailBody}`;
+      const mailLink = document.createElement('a');
+      mailLink.href = mailtoUrl;
+      mailLink.hidden = true;
+      document.body.appendChild(mailLink);
+      mailLink.click();
+      mailLink.remove();
+
+      const status = document.getElementById('contactInquiryStatus');
+      if (status) {
+        status.textContent = 'Your email app should open with a draft. Review and send it there; this website has not sent your enquiry.';
+      }
+    });
+  }
+
   // --- Accessible Focus Trap Helper (WCAG 2.2 AA) ---
   function trapFocusIn(container, getPreviousFocusEl, onClose) {
     const selector = 'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -328,8 +374,12 @@
 
   // --- Animated Number Counters ---
   const counterElements = document.querySelectorAll('[data-counter-target]');
+  const prefersReducedMotion = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if ('IntersectionObserver' in window && counterElements.length > 0) {
+  if (prefersReducedMotion) {
+    counterElements.forEach(setCounterFinalValue);
+  } else if ('IntersectionObserver' in window && counterElements.length > 0) {
     const counterObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
@@ -344,9 +394,15 @@
 
     counterElements.forEach((el) => counterObserver.observe(el));
   } else {
-    counterElements.forEach((el) => {
-      el.textContent = el.getAttribute('data-counter-target');
-    });
+    counterElements.forEach(setCounterFinalValue);
+  }
+
+  function setCounterFinalValue(el) {
+    const target = parseFloat(el.getAttribute('data-counter-target'));
+    const suffix = el.getAttribute('data-counter-suffix') || '';
+    const prefix = el.getAttribute('data-counter-prefix') || '';
+    const decimals = parseInt(el.getAttribute('data-counter-decimals') || '0', 10);
+    el.textContent = prefix + target.toFixed(decimals) + suffix;
   }
 
   function startCounterAnimation(el) {

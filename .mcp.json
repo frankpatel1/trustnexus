@@ -7,6 +7,11 @@
         "x-api-key": "${TWENTYFIRST_API_KEY}"
       },
       "tools": ["*"]
+    },
+    "my-mcp-server-ee3237b6": {
+      "type": "stdio",
+      "command": "enter",
+      "args": []
     }
   }
 }

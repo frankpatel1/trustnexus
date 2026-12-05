@@ -415,16 +415,10 @@
         <div class="exploded-view-container reveal-on-scroll">
 
           <!-- Exploded SVG Graphic -->
-          <div
-            style="background: #081B33; border: 1px solid rgba(37, 99, 235, 0.3); border-radius: 6px; padding: 24px; box-shadow: var(--shadow-lg);">
-            <div
-              style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(37, 99, 235, 0.2); padding-bottom: 12px; margin-bottom: 16px;">
-              <span
-                style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; color: var(--blue); font-weight: 600;">CONVERGED
-                ARCHITECTURE SLICES</span>
-              <span
-                style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.05em; color: #94A3B8;">INTERACTIVE
-                3D TIERS</span>
+          <div class="exploded-visual-panel">
+            <div class="exploded-visual-header">
+              <span class="exploded-visual-kicker">CONVERGED ARCHITECTURE</span>
+              <span class="exploded-visual-count">04 LAYERS <span aria-hidden="true">/</span> SELECT TO INSPECT</span>
             </div>
 
             <svg class="exploded-layers-svg" viewBox="0 0 500 490" fill="none" xmlns="http://www.w3.org/2000/svg"
@@ -445,7 +439,7 @@
                 <polygon points="250,20 420,85 250,150 80,85" class="slice-polygon" />
                 <circle cx="250" cy="85" r="5" fill="var(--blue)" class="data-node-pulse" />
                 <text x="250" y="89" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace"
-                  font-size="11" font-weight="700" letter-spacing="0.05em">OVERARCHING BRAIN: BMS &amp; SOFTWARE</text>
+                  font-size="16" font-weight="700" letter-spacing="0.03em">04 // BMS &amp; INTEGRATION</text>
               </g>
 
               <!-- Layer 3: Active Nodes (Upper Middle) -->
@@ -458,8 +452,7 @@
                 <circle cx="180" cy="185" r="4" fill="var(--blue)" />
                 <circle cx="320" cy="185" r="4" fill="var(--blue)" />
                 <text x="250" y="189" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace"
-                  font-size="11" font-weight="700" letter-spacing="0.05em">ACTIVE NODES: ACCESS &amp;
-                  SURVEILLANCE</text>
+                  font-size="16" font-weight="700" letter-spacing="0.03em">03 // ACCESS &amp; SENSOR NODES</text>
               </g>
 
               <!-- Layer 2: Perimeter Layer (Lower Middle) -->
@@ -471,8 +464,7 @@
                 <polygon points="250,220 420,285 250,350 80,285" class="slice-polygon" />
                 <circle cx="250" cy="285" r="4" fill="#2563EB" />
                 <text x="250" y="289" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace"
-                  font-size="11" font-weight="700" letter-spacing="0.05em">PERIMETER LAYER: SENSING &amp;
-                  BOUNDARY</text>
+                  font-size="16" font-weight="700" letter-spacing="0.03em">02 // PERIMETER &amp; LIFE SAFETY</text>
               </g>
 
               <!-- Layer 1: Base Layer (Foundation Slice) -->
@@ -484,8 +476,7 @@
                 <polygon points="250,320 420,385 250,450 80,385" class="slice-polygon" />
                 <circle cx="250" cy="385" r="4" fill="var(--blue)" />
                 <text x="250" y="389" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace"
-                  font-size="11" font-weight="700" letter-spacing="0.05em">BASE LAYER: NETWORK &amp;
-                  INFRASTRUCTURE</text>
+                  font-size="16" font-weight="700" letter-spacing="0.03em">01 // NETWORK FOUNDATION</text>
               </g>
 
               <line x1="250" y1="40" x2="250" y2="465" stroke="var(--blue)" stroke-width="2" stroke-dasharray="6 6"
@@ -496,18 +487,18 @@
           <!-- Layer Selectors & Inspector Card -->
           <div class="layer-selector-list">
 
-            <div class="blueprint-card corner-brackets" id="activeLayerInfo">
-              <span class="step-number">ARCHITECTURE TIER 01</span>
-              <h3 class="layer-title" style="margin-top: 4px; font-size: 1.35rem; color: var(--navy);">Layer 01 // Base
-                &amp; Physical Infrastructure</h3>
-              <p class="layer-summary" style="margin: 12px 0 16px; font-size: 0.95rem; line-height: 1.6;">
+            <div class="blueprint-card corner-brackets layer-inspector" id="activeLayerInfo">
+              <div class="layer-inspector-heading">
+                <span class="step-number">ARCHITECTURE TIER 01</span>
+                <span class="layer-inspector-state"><span aria-hidden="true"></span> ACTIVE TIER</span>
+              </div>
+              <h3 class="layer-title layer-inspector-title">Layer 01 // Base &amp; Physical Infrastructure</h3>
+              <p class="layer-summary">
                 Heavy-gauge GI cable trays, separated containment conduits for ELV and HT power, dedicated low-impedance
                 earthing pits (&lt;1 ohm), and uninterruptible power busbars with dual ATS redundancy.
               </p>
-              <div style="margin-top: 16px;">
-                <h5
-                  style="font-family: var(--font-heading); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 8px;">
-                  Convergence Subsystems:</h5>
+              <div class="layer-inspector-section">
+                <h4 class="layer-inspector-label">Convergence subsystems</h4>
                 <div class="layer-tags">
                   <span class="layer-subsystem-tag">Containment Conduits</span>
                   <span class="layer-subsystem-tag">Dual UPS Busbars</span>
@@ -515,52 +506,47 @@
                   <span class="layer-subsystem-tag">Raceway Thermal Isolation</span>
                 </div>
               </div>
-              <div style="margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border-light);">
-                <h5
-                  style="font-family: var(--font-heading); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--slate); margin-bottom: 6px;">
-                  Compliance &amp; Engineering Protocols:</h5>
-                <div
-                  style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--blue-deep); margin-bottom: 16px;">
+              <div class="layer-inspector-standards">
+                <h4 class="layer-inspector-label">Compliance &amp; engineering protocols</h4>
+                <p class="layer-standards">
                   EIA/TIA 568.0-D • IS 3043 Grounding Code • UL Listed Fire-Stop Sealants
-                </div>
-                <a href="../solutions/network-it-infra/" class="btn btn-primary btn-sm"
-                  style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem;">Explore Network &amp;
-                  IT Backbone →</a>
+                </p>
+                <a href="../solutions/network-it-infra/" class="btn btn-primary btn-sm layer-inspector-link">Explore Network &amp; IT Backbone <span aria-hidden="true">→</span></a>
               </div>
             </div>
 
             <!-- Clickable Layer Buttons -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-              <button class="layer-select-btn active" data-layer="1" aria-pressed="true">
+            <div class="layer-select-grid" role="group" aria-label="Choose an architecture layer">
+              <button class="layer-select-btn active" type="button" data-layer="1" aria-pressed="true" aria-controls="activeLayerInfo">
                 <span class="layer-num">01</span>
-                <div>
-                  <div class="layer-title" style="font-size: 0.95rem;">Base Layer</div>
-                  <span style="font-size: 0.75rem; color: var(--slate);">Network &amp; server foundation</span>
-                </div>
+                <span class="layer-select-copy">
+                  <span class="layer-select-title">Base Layer</span>
+                  <span class="layer-select-description">Network &amp; server foundation</span>
+                </span>
               </button>
 
-              <button class="layer-select-btn" data-layer="2" aria-pressed="false">
+              <button class="layer-select-btn" type="button" data-layer="2" aria-pressed="false" aria-controls="activeLayerInfo">
                 <span class="layer-num">02</span>
-                <div>
-                  <div class="layer-title" style="font-size: 0.95rem;">Perimeter Layer</div>
-                  <span style="font-size: 0.75rem; color: var(--slate);">Boundary &amp; fire sensing</span>
-                </div>
+                <span class="layer-select-copy">
+                  <span class="layer-select-title">Perimeter Layer</span>
+                  <span class="layer-select-description">Boundary &amp; fire sensing</span>
+                </span>
               </button>
 
-              <button class="layer-select-btn" data-layer="3" aria-pressed="false">
+              <button class="layer-select-btn" type="button" data-layer="3" aria-pressed="false" aria-controls="activeLayerInfo">
                 <span class="layer-num">03</span>
-                <div>
-                  <div class="layer-title" style="font-size: 0.95rem;">Active Nodes</div>
-                  <span style="font-size: 0.75rem; color: var(--slate);">Access gates &amp; cameras</span>
-                </div>
+                <span class="layer-select-copy">
+                  <span class="layer-select-title">Active Nodes</span>
+                  <span class="layer-select-description">Access gates &amp; cameras</span>
+                </span>
               </button>
 
-              <button class="layer-select-btn" data-layer="4" aria-pressed="false">
+              <button class="layer-select-btn" type="button" data-layer="4" aria-pressed="false" aria-controls="activeLayerInfo">
                 <span class="layer-num">04</span>
-                <div>
-                  <div class="layer-title" style="font-size: 0.95rem;">Overarching Brain</div>
-                  <span style="font-size: 0.75rem; color: var(--slate);">BMS &amp; integration software</span>
-                </div>
+                <span class="layer-select-copy">
+                  <span class="layer-select-title">Overarching Brain</span>
+                  <span class="layer-select-description">BMS &amp; integration software</span>
+                </span>
               </button>
             </div>
 

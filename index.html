@@ -388,7 +388,7 @@
           </p>
         </div>
 
-        <div class="paradigm-matrix-container reveal-on-scroll" data-ui>
+        <div class="paradigm-matrix-container reveal-on-scroll" data-ui role="region" aria-label="Scrollable infrastructure comparison table" tabindex="0">
           <table class="paradigm-matrix-table" role="table" aria-label="The TrustNexus Blueprint: Traditional Integrators vs. Converged Infrastructure">
             <thead>
               <tr>
@@ -711,12 +711,13 @@
 
 
     <!-- SECTION: Interactive Technical FAQ Accordion -->
-    <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading">
+    <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading" id="faq">
       <div class="container">
         <div style="max-width: 760px; margin: 0 auto 36px; text-align: center;">
           <h2 id="faq-heading" style="color: var(--navy);">Frequently Asked Questions</h2>
           <p style="font-size: 1rem; color: var(--slate); margin-top: 6px;">
             Clear answers to common questions about brownfield integrations, response commitments, and AMC 2.0 coverage.
+            Need project-specific guidance? <a class="faq-support-link" href="contact/">Talk to our engineering team.</a>
           </p>
         </div>
 
@@ -830,9 +831,9 @@
           </h2>
         </div>
 
-        <!-- Kinetic Infinite Logo Marquee: OEM Partners -->
-        <div class="logo-marquee-container" style="margin-top: 28px;" aria-label="Tier-1 Global OEM Partners Continuous Ticker">
-          <div class="logo-marquee-track">
+        <!-- OEM Partner Logo Grid -->
+        <div class="logo-grid-container" style="margin-top: 28px;" role="group" aria-label="Technology partners">
+          <div class="logo-grid-track">
             <div class="logo-badge-card" title="Bosch Security & Safety Systems">
               <img src="assets/images/logos/oem-partners/surveillance/bosch.jpg" alt="Bosch Logo" loading="lazy">
             </div>
@@ -897,10 +898,11 @@
     </section>
 
     <!-- 6. Industry Track Record & Client Credibility -->
-    <section class="section-padding-sm" style="background: #FFFFFF;" aria-labelledby="leaders-heading">
+    <section class="section-padding-sm home-industries-section" style="background: #FFFFFF;" aria-labelledby="industries-heading" id="industries">
       <div class="container">
         <div style="text-align: center; max-width: 840px; margin: 0 auto;">
-          <h2 id="leaders-heading" style="font-size: clamp(1.75rem, 3vw, 2.3rem); color: var(--navy);">
+          <span class="tech-badge">INDUSTRIES WE SERVE</span>
+          <h2 id="industries-heading" style="font-size: clamp(1.75rem, 3vw, 2.3rem); color: var(--navy);">
             Industry Track Record &amp; Client Credibility
           </h2>
           <p style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-top: 8px; letter-spacing: -0.01em;">
@@ -908,9 +910,36 @@
           </p>
         </div>
 
-        <!-- Client Logos Kinetic Marquee Slider -->
-        <div class="logo-marquee-container" style="margin-top: 32px;" aria-label="Marquee Client Logos Continuous Ticker">
-          <div class="logo-marquee-track reverse">
+        <div class="home-industry-grid reveal-on-scroll" role="list" aria-label="Industries served">
+          <a class="home-industry-card" href="track-record/#industry-energy">
+            <span class="home-industry-card__label">01 / ENERGY</span>
+            <h3>Energy &amp; Chemicals</h3>
+            <p>Explore deployments across refining, petrochemicals, and chemical manufacturing.</p>
+            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-industry-card" href="track-record/#industry-pharma">
+            <span class="home-industry-card__label">02 / LIFE SCIENCES</span>
+            <h3>Pharma &amp; Life Sciences</h3>
+            <p>See infrastructure designed for cleanrooms, API plants, and regulated environments.</p>
+            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-industry-card" href="track-record/#industry-enterprise">
+            <span class="home-industry-card__label">03 / ENTERPRISE</span>
+            <h3>Enterprise &amp; Financial Services</h3>
+            <p>Review connected campus and secure financial-operations deployments.</p>
+            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-industry-card" href="track-record/#industry-government">
+            <span class="home-industry-card__label">04 / PUBLIC SECTOR</span>
+            <h3>Government &amp; Institutions</h3>
+            <p>Explore public-sector and institutional infrastructure references.</p>
+            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+
+        <!-- Client Logo Grid -->
+        <div class="logo-grid-container" style="margin-top: 32px;" role="group" aria-label="Selected client organizations">
+          <div class="logo-grid-track">
             <div class="logo-badge-card" title="Indian Oil Corporation Limited (IOCL)">
               <img src="assets/images/logos/clients-track-record/energy-chemicals/iocl.jpg" alt="IOCL Logo" loading="lazy">
             </div>
@@ -938,6 +967,52 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <section class="section-padding home-insights-section" aria-labelledby="home-insights-heading" id="insights">
+      <div class="container">
+        <div class="home-content-heading">
+          <span class="tech-badge">BLOGS &amp; INSIGHTS</span>
+          <h2 id="home-insights-heading">Explore our engineering resources</h2>
+          <p>Start with TrustNexus resources on converged architecture, engineering governance, and field experience.</p>
+        </div>
+
+        <div class="home-insight-grid reveal-on-scroll">
+          <a class="home-insight-card" href="overview/">
+            <span class="home-insight-card__label">ARCHITECTURE</span>
+            <h3>How a facility’s systems work as one</h3>
+            <p>Explore the connected layers behind security, life safety, access control, and facility networks.</p>
+            <span class="home-insight-card__link">Explore the architecture <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-insight-card" href="engineering-governance/">
+            <span class="home-insight-card__label">ENGINEERING GOVERNANCE</span>
+            <h3>From design through handover</h3>
+            <p>Review the principles that guide planning, installation, testing, commissioning, and maintenance.</p>
+            <span class="home-insight-card__link">Read the governance policy <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-insight-card" href="track-record/">
+            <span class="home-insight-card__label">FIELD EXPERIENCE</span>
+            <h3>Engineering across real facility environments</h3>
+            <p>See selected deployments and sector-relevant engineering deliverables from the TrustNexus track record.</p>
+            <span class="home-insight-card__link">Explore the track record <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding home-careers-section" aria-labelledby="home-careers-heading" id="careers">
+      <div class="container">
+        <div class="home-careers-panel reveal-on-scroll">
+          <div class="home-careers-copy">
+            <span class="tech-badge">CAREERS</span>
+            <h2 id="home-careers-heading">Help build facilities that work as one.</h2>
+            <p>Interested in connected infrastructure, engineering, or lifecycle support? Introduce yourself to our team and ask about potential opportunities.</p>
+          </div>
+          <a class="btn btn-primary btn-lg home-careers-cta" href="mailto:info@trustnexustechnologies.com?subject=Career%20enquiry%20-%20TrustNexus">
+            Start a career conversation <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -992,6 +1067,9 @@
               <li><a href="track-record/">Track Record</a></li>
               <li><a href="leadership/">Leadership</a></li>
               <li><a href="engineering-governance/">Engineering Governance</a></li>
+              <li><a href="#industries">Industries</a></li>
+              <li><a href="#insights">Blogs &amp; Insights</a></li>
+              <li><a href="#careers">Careers</a></li>
             </ul>
           </nav>
 

@@ -105,21 +105,24 @@
       const data = layerData[layerId];
       const link = layerLinks[layerId];
       infoBox.innerHTML = `
-        <span class="step-number">ARCHITECTURE TIER 0${layerId}</span>
-        <h3 class="layer-title" style="margin-top: 4px; font-size: 1.35rem; color: var(--navy);">${data.title}</h3>
-        <p class="layer-summary" style="margin: 12px 0 16px; font-size: 0.95rem; line-height: 1.6;">${data.summary}</p>
-        <div style="margin-top: 16px;">
-          <h5 style="font-family: var(--font-heading); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 8px;">Convergence Subsystems:</h5>
+        <div class="layer-inspector-heading">
+          <span class="step-number">ARCHITECTURE TIER 0${layerId}</span>
+          <span class="layer-inspector-state"><span aria-hidden="true"></span> ACTIVE TIER</span>
+        </div>
+        <h3 class="layer-title layer-inspector-title">${data.title}</h3>
+        <p class="layer-summary">${data.summary}</p>
+        <div class="layer-inspector-section">
+          <h4 class="layer-inspector-label">Convergence subsystems</h4>
           <div class="layer-tags">
             ${data.subsystems.map(s => `<span class="layer-subsystem-tag">${s}</span>`).join('')}
           </div>
         </div>
-        <div style="margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border-light);">
-          <h5 style="font-family: var(--font-heading); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--slate); margin-bottom: 6px;">Compliance & Engineering Protocols:</h5>
-          <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--blue-deep); margin-bottom: 16px;">
+        <div class="layer-inspector-standards">
+          <h4 class="layer-inspector-label">Compliance &amp; engineering protocols</h4>
+          <p class="layer-standards">
             ${data.standards.join(' • ')}
-          </div>
-          ${link ? `<a href="${link.url}" class="btn btn-primary btn-sm" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem;">${link.label}</a>` : ''}
+          </p>
+          ${link ? `<a href="${link.url}" class="btn btn-primary btn-sm layer-inspector-link">${link.label.replace(' →', '')} <span aria-hidden="true">→</span></a>` : ''}
         </div>
       `;
     }
@@ -131,6 +134,9 @@
         selectLayer(this.getAttribute('data-layer'));
       });
       btn.addEventListener('mouseenter', function () {
+        selectLayer(this.getAttribute('data-layer'));
+      });
+      btn.addEventListener('focus', function () {
         selectLayer(this.getAttribute('data-layer'));
       });
     });
