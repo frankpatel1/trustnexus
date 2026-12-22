@@ -914,6 +914,59 @@
 
   }
 
+  // --- Mission Component Interactive Pillar Tabs ---
+  const missionTabs = Array.from(document.querySelectorAll('[data-mission-tab]'));
+  const missionPanels = Array.from(document.querySelectorAll('[data-mission-panel]'));
+
+  if (missionTabs.length > 0 && missionPanels.length > 0) {
+    function activateMissionTab(targetTab) {
+      const targetId = targetTab.getAttribute('data-mission-tab');
+
+      missionTabs.forEach((tab) => {
+        const isMatch = tab === targetTab;
+        tab.classList.toggle('is-active', isMatch);
+        tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        tab.setAttribute('tabindex', isMatch ? '0' : '-1');
+      });
+
+      missionPanels.forEach((panel) => {
+        const isMatch = panel.getAttribute('data-mission-panel') === targetId;
+        panel.classList.toggle('is-active', isMatch);
+        if (isMatch) {
+          panel.removeAttribute('hidden');
+        } else {
+          panel.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    missionTabs.forEach((tab, index) => {
+      tab.addEventListener('click', function () {
+        activateMissionTab(tab);
+      });
+
+      tab.addEventListener('keydown', function (event) {
+        let nextIndex = null;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+          nextIndex = (index + 1) % missionTabs.length;
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+          nextIndex = (index - 1 + missionTabs.length) % missionTabs.length;
+        } else if (event.key === 'Home') {
+          nextIndex = 0;
+        } else if (event.key === 'End') {
+          nextIndex = missionTabs.length - 1;
+        }
+
+        if (nextIndex !== null) {
+          event.preventDefault();
+          const nextTab = missionTabs[nextIndex];
+          activateMissionTab(nextTab);
+          nextTab.focus();
+        }
+      });
+    });
+  }
+
 })();
 
 

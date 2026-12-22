@@ -3,7 +3,7 @@
    Theme: "White, Blue & Orange" (Precision Converged Infrastructure)
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&display=swap');
 
 :root {
 
@@ -11,10 +11,10 @@
      Security & Surveillance Solutions in India - Design System Tokens
      ========================================================================== */
   /* Main Font Style & Stacks */
-  --font-family-primary: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-family-stack: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-heading: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-body: 'Manrope', Arial, Helvetica, sans-serif;
+  --font-family-primary: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-family-stack: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-heading: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-body: 'DM Sans', Arial, Helvetica, sans-serif;
   --font-size-base: 16px;
   --font-weight-base: 500;
   --font-lineHeight-base: 28.8px;
@@ -154,11 +154,11 @@
   --border-blue: rgba(37, 99, 235, 0.35);
   
   /* Typography - Security & Surveillance Solutions Design System */
-  --font-family-primary: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-family-stack: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-heading: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-body: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-mono: 'Manrope', monospace;
+  --font-family-primary: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-family-stack: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-heading: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-body: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-mono: 'DM Sans', monospace;
 
   /* Elevations (Anti-Slop: Elements at rest carry no shadows) */
   --shadow-sm: none;
@@ -322,7 +322,7 @@ img {
   background: var(--color-surface-raised, #F8FAFC);
   border: 1px solid var(--color-surface-border, #E2E8F0);
   border-left: 3px solid var(--color-surface-strong, #C2410C);
-  font-family: var(--font-family-primary, 'Manrope', sans-serif);
+  font-family: var(--font-family-primary, 'DM Sans', sans-serif);
   font-size: var(--font-size-xs, 14px);
   font-weight: 600;
   letter-spacing: 0.05em;
@@ -756,7 +756,7 @@ img {
   justify-content: center;
   gap: var(--space-2, 8px);
   padding: var(--space-4, 10px) var(--space-7, 16px);
-  font-family: var(--font-heading, 'Manrope', sans-serif);
+  font-family: var(--font-heading, 'DM Sans', sans-serif);
   font-weight: 700;
   font-size: var(--font-size-sm, 16px);
   border-radius: var(--radius-sm, 4px);
@@ -5505,7 +5505,7 @@ img {
 }
 
 .nav-link {
-  font-family: var(--font-body, 'Manrope', sans-serif);
+  font-family: var(--font-body, 'DM Sans', sans-serif);
   font-weight: 600;
   font-size: clamp(0.8rem, 0.85vw, 0.88rem);
   color: #0F172A;
@@ -6103,7 +6103,7 @@ img {
   border-radius: 8px !important;
   padding: 13px 18px !important;
   color: #FFFFFF !important;
-  font-family: var(--font-body, 'Manrope', sans-serif) !important;
+  font-family: var(--font-body, 'DM Sans', sans-serif) !important;
   font-size: 0.92rem !important;
   transition: all 0.2s ease !important;
   box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4) !important;
@@ -6873,11 +6873,11 @@ img {
    Security & Surveillance Solutions in India - Full Website System Overrides
    ========================================================================== */
 body, html {
-  font-family: var(--font-family-primary, 'Manrope', Arial, Helvetica, sans-serif) !important;
+  font-family: var(--font-family-primary, 'DM Sans', Arial, Helvetica, sans-serif) !important;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-heading, 'Manrope', Arial, Helvetica, sans-serif) !important;
+  font-family: var(--font-heading, 'DM Sans', Arial, Helvetica, sans-serif) !important;
 }
 
 /* Card & Surface Tokens */
@@ -6957,7 +6957,7 @@ html {
 }
 
 body {
-  font-family: var(--font-family-primary, 'Manrope', Arial, Helvetica, sans-serif) !important;
+  font-family: var(--font-family-primary, 'DM Sans', Arial, Helvetica, sans-serif) !important;
   font-size: var(--fluid-body);
   line-height: clamp(1.55, 1.5 + 0.3vw, 1.72);
   color: var(--color-text-primary, #0F172A);
@@ -7641,11 +7641,11 @@ p {
 }
 
 :root {
-  --font-family-primary: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-family-stack: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-heading: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-body: 'Manrope', Arial, Helvetica, sans-serif;
-  --font-mono: 'Manrope', Arial, Helvetica, sans-serif;
+  --font-family-primary: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-family-stack: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-heading: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-body: 'DM Sans', Arial, Helvetica, sans-serif;
+  --font-mono: 'DM Sans', Arial, Helvetica, sans-serif;
   --color-text-primary: #0F172A;
   --color-text-secondary: #475569;
   --color-text-tertiary: #1E293B;
@@ -11971,6 +11971,1068 @@ body.contact-page {
 
   .home-industry-card:hover,
   .home-insight-card:hover {
+    transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   2026 Redesign: Mission Component & Purposeful GPU Animations
+   ========================================================================== */
+
+:root {
+  --ease-out-ui: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* --- Hero Entrance Choreography (transform + opacity only) --- */
+@keyframes tnHeroSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tnHeroVisualIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tnFadeOnly {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes tnStatusPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82);
+  }
+}
+
+.hero-entrance {
+  opacity: 0;
+  animation: tnHeroSlideUp 520ms var(--ease-out-ui) var(--hero-delay, 0ms) forwards;
+}
+
+.hero-entrance-visual {
+  opacity: 0;
+  animation: tnHeroVisualIn 620ms var(--ease-out-ui) 160ms forwards;
+}
+
+.home-visual-body {
+  position: relative;
+}
+
+.hero-visual-status {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 9999px;
+  background: rgba(7, 25, 44, 0.84);
+  border: 1px solid rgba(96, 165, 250, 0.38);
+  color: #E2E8F0;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  backdrop-filter: blur(8px);
+}
+
+.hero-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3B82F6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.8);
+  animation: tnStatusPulse 2.4s ease-in-out infinite;
+}
+
+/* --- Staggered Scroll Reveals --- */
+.reveal-on-scroll.reveal-stagger {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+.reveal-on-scroll.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 480ms var(--ease-out-ui),
+    transform 480ms var(--ease-out-ui);
+}
+
+.reveal-on-scroll.reveal-stagger.is-revealed > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(1) { transition-delay: 0ms; }
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(2) { transition-delay: 55ms; }
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(3) { transition-delay: 110ms; }
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(4) { transition-delay: 165ms; }
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(5) { transition-delay: 220ms; }
+.reveal-on-scroll.reveal-stagger.is-revealed > *:nth-child(6) { transition-delay: 275ms; }
+
+/* --- Tactile Button Press & Pointer-Gated Hover --- */
+.btn {
+  transition:
+    transform 140ms var(--ease-out-ui),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+  .btn:active {
+    transform: scale(0.985);
+  }
+  .mission-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgba(7, 25, 44, 0.08);
+    border-color: rgba(37, 99, 235, 0.35);
+  }
+}
+
+/* ==========================================================================
+   Mission Component (#mission)
+   ========================================================================== */
+.mission-section {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+  border-top: 1px solid #E2E8F0;
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: start;
+}
+
+.mission-badge {
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.mission-title {
+  color: var(--navy);
+  font-size: clamp(1.9rem, 3.3vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px;
+}
+
+.mission-lead {
+  color: var(--slate, #334155);
+  font-size: 1.06rem;
+  line-height: 1.7;
+  margin: 0 0 28px;
+  max-width: 58ch;
+}
+
+.mission-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.mission-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #334155;
+  font-family: var(--font-heading, 'DM Sans', sans-serif);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 140ms var(--ease-out-ui),
+    box-shadow 180ms ease;
+}
+
+.mission-tab:active {
+  transform: scale(0.985);
+}
+
+.mission-tab-num {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.mission-tab.is-active {
+  background: var(--navy-950, #07192C);
+  border-color: var(--navy-950, #07192C);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(7, 25, 44, 0.14);
+}
+
+.mission-tab.is-active .mission-tab-num {
+  color: #60A5FA;
+}
+
+.mission-tab:focus-visible {
+  outline: 2px solid var(--blue-600, #2563EB);
+  outline-offset: 2px;
+}
+
+.mission-panels {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid var(--blue-600, #2563EB);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+@keyframes tnPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mission-panel.is-active {
+  animation: tnPanelEnter 220ms var(--ease-out-ui) forwards;
+}
+
+.mission-panel-title {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.mission-panel-desc {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+.mission-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Right Column: Mission Commitments Stack */
+.mission-commitments {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mission-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+  transition:
+    transform 220ms var(--ease-out-ui),
+    box-shadow 220ms var(--ease-out-ui),
+    border-color 220ms ease;
+}
+
+.mission-card-icon {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mission-card--blue .mission-card-icon {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563EB;
+}
+
+.mission-card--navy .mission-card-icon {
+  background: rgba(7, 25, 44, 0.08);
+  color: #07192C;
+}
+
+.mission-card--orange .mission-card-icon {
+  background: rgba(194, 65, 12, 0.1);
+  color: #C2410C;
+}
+
+.mission-card-eyebrow {
+  display: block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #64748B;
+  margin-bottom: 4px;
+}
+
+.mission-card-title {
+  margin: 0 0 6px;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.mission-card-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+@media (max-width: 960px) {
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-entrance,
+  .hero-entrance-visual {
+    animation: tnFadeOnly 240ms ease forwards;
+    transform: none;
+  }
+  .hero-status-dot {
+    animation: none;
+  }
+  .reveal-on-scroll.reveal-stagger > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .mission-panel.is-active {
+    animation: tnFadeOnly 180ms ease forwards;
+  }
+  .btn:hover,
+  .btn:active,
+  .mission-card:hover {
+    transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   21st.dev-Inspired Hero Backgrounds (Why Us, OEM Categories, Track Record)
+   ========================================================================== */
+.solution-hero-banner.hero-bg-21st {
+  position: relative;
+  overflow: hidden;
+  background-color: #07192C;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.22);
+  color: #FFFFFF;
+}
+
+.solution-hero-banner.hero-bg-21st::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 85% 80% at 50% 35%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 35%, #000 40%, transparent 100%);
+  pointer-events: none;
+}
+
+.solution-hero-banner.hero-bg-21st::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.solution-hero-banner.hero-bg-why-us::after {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(37, 99, 235, 0.28) 0%, transparent 52%),
+    radial-gradient(circle at 84% 78%, rgba(194, 65, 12, 0.22) 0%, transparent 48%);
+}
+
+.solution-hero-banner.hero-bg-oem::after {
+  background:
+    radial-gradient(circle at 22% 25%, rgba(37, 99, 235, 0.32) 0%, transparent 54%),
+    radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.18) 0%, transparent 45%);
+}
+
+.solution-hero-banner.hero-bg-track-record::after {
+  background:
+    radial-gradient(circle at 16% 24%, rgba(59, 130, 246, 0.28) 0%, transparent 50%),
+    radial-gradient(circle at 86% 74%, rgba(249, 115, 22, 0.2) 0%, transparent 46%);
+}
+
+.solution-hero-banner.hero-bg-21st > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.solution-hero-banner.hero-bg-21st h1,
+.solution-hero-banner.hero-bg-21st .hero-split-title {
+  color: #FFFFFF !important;
+}
+
+.solution-hero-banner.hero-bg-21st p,
+.solution-hero-banner.hero-bg-21st .hero-split-desc {
+  color: #CBD5E1 !important;
+}
+
+.solution-hero-banner.hero-bg-21st .metric-tile {
+  background: rgba(15, 41, 74, 0.72);
+  border: 1px solid rgba(96, 165, 250, 0.24);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgba(4, 14, 28, 0.32);
+  transition:
+    transform 200ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.solution-hero-banner.hero-bg-21st .metric-val {
+  color: #60A5FA;
+}
+
+.solution-hero-banner.hero-bg-21st .metric-label {
+  color: #F8FAFC;
+}
+
+.solution-hero-banner.hero-bg-21st .metric-sub {
+  color: #94A3B8;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .solution-hero-banner.hero-bg-21st .metric-tile:hover {
+    transform: translateY(-2px);
+    border-color: rgba(96, 165, 250, 0.5);
+    box-shadow: 0 16px 36px rgba(4, 14, 28, 0.45);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .solution-hero-banner.hero-bg-21st .metric-tile {
+    transition: none;
+  }
+  .solution-hero-banner.hero-bg-21st .metric-tile:hover {
+    transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   21st.dev Component Suite: Nav, Syntra Hero, Shiny Button, Timeline,
+   Dual-Column FAQ, Logo Cloud 2, Contact Card & Lucide-Style Icons
+   ========================================================================== */
+
+/* --- Uniform Lucide-style SVG Icons (@shadcn/components/icons) --- */
+.tn-icon {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.home-hero-disciplines span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.home-hero-disciplines .tn-icon {
+  width: 14px;
+  height: 14px;
+  color: #2563EB;
+}
+
+/* --- Shiny Button (@hyperiux/components/shiny-button) --- */
+.btn-shiny {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-shiny::after {
+  content: '';
+  position: absolute;
+  inset: -40% auto -40% -60%;
+  width: 45%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.34) 50%,
+    transparent 100%
+  );
+  transform: translateX(-120%) skewX(-20deg);
+  transition: transform 620ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1));
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-shiny:hover::after {
+    transform: translateX(420%) skewX(-20deg);
+  }
+}
+
+/* --- Navigation Menu Polish (@sean0205/components/navigation-menu) --- */
+.site-header {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+}
+
+.site-header .nav-link {
+  border-radius: 8px;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-header .nav-link:hover {
+    background-color: rgba(37, 99, 235, 0.06);
+  }
+}
+
+.site-header .dropdown-menu {
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 18px 40px -8px rgba(7, 25, 44, 0.14);
+  transform-origin: top center;
+}
+
+/* --- Syntra-Inspired Home Hero (@clevision/components/syntra-hero) --- */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 75% 55% at 50% -10%, rgba(37, 99, 235, 0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 25%, rgba(194, 65, 12, 0.06) 0%, transparent 65%),
+    #FFFFFF;
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(15, 41, 74, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 41, 74, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 75% at 50% 30%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 75% at 50% 30%, #000 35%, transparent 100%);
+  pointer-events: none;
+}
+
+.home-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero-visual {
+  box-shadow: 0 24px 54px -12px rgba(7, 25, 44, 0.16);
+  border: 1px solid rgba(203, 213, 225, 0.9);
+}
+
+/* --- Shared Section Header --- */
+.tn-section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 44px;
+}
+
+.tn-section-title {
+  margin: 10px 0 12px;
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+}
+
+.tn-section-sub {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+/* --- Engineering Delivery Timeline (@preetsuthar17/components/timeline) --- */
+.tn-timeline-section {
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.tn-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  position: relative;
+}
+
+.tn-timeline::before {
+  content: '';
+  position: absolute;
+  top: 22px;
+  left: 44px;
+  right: 44px;
+  height: 2px;
+  background: linear-gradient(90deg, #2563EB 0%, #60A5FA 55%, #C2410C 100%);
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.tn-timeline-item {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tn-timeline-marker {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #07192C;
+  color: #60A5FA;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 6px 16px rgba(7, 25, 44, 0.14);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 200ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1)), background-color 200ms ease;
+}
+
+.tn-timeline-marker .tn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.tn-timeline-card {
+  flex: 1;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+  transition:
+    transform 200ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.tn-timeline-step {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #2563EB;
+  margin-bottom: 6px;
+}
+
+.tn-timeline-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.tn-timeline-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: #475569;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tn-timeline-item:hover .tn-timeline-marker {
+    transform: translateY(-2px);
+    background: #2563EB;
+    color: #FFFFFF;
+  }
+  .tn-timeline-item:hover .tn-timeline-card {
+    transform: translateY(-3px);
+    border-color: rgba(37, 99, 235, 0.35);
+    box-shadow: 0 12px 28px rgba(7, 25, 44, 0.08);
+  }
+}
+
+/* --- Dual-Column FAQ (@shadcn/components/dual-column-faq) --- */
+.dual-faq-section {
+  background: #FFFFFF !important;
+}
+
+.dual-faq-section .container {
+  display: block !important;
+  max-width: 1180px !important;
+}
+
+.dual-faq-section .container > :first-child {
+  padding-top: 0;
+}
+
+.dual-faq-section .container > :first-child::before {
+  display: none !important;
+  content: none !important;
+}
+
+.dual-faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: start;
+  width: 100%;
+}
+
+.dual-faq-section .home-faq-content-column,
+.dual-faq-section .faq-accordion-21st {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: 100%;
+  max-width: none;
+}
+
+.dual-faq-intro {
+  position: sticky;
+  top: 96px;
+}
+
+.dual-faq-title {
+  margin: 10px 0 12px;
+  color: var(--navy);
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.dual-faq-desc {
+  margin: 0 0 22px;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+.dual-faq-filters {
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.dual-faq-support-note {
+  margin: 0;
+  font-size: 0.94rem;
+  color: #475569;
+}
+
+/* --- Logo Cloud 2 (@shaban/components/logo-cloud-2) --- */
+.oem-cloud-section {
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.oem-cloud-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 36px;
+}
+
+.oem-logo-cloud-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1px;
+  background: #E2E8F0;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.oem-cloud-cell {
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 20px;
+  min-height: 96px;
+  transition: background-color 180ms ease;
+}
+
+.oem-cloud-cell img {
+  max-width: 124px;
+  max-height: 44px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.05);
+  opacity: 0.78;
+  transition:
+    filter 220ms ease,
+    opacity 220ms ease,
+    transform 220ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .oem-cloud-cell:hover {
+    background: #F8FAFC;
+  }
+  .oem-cloud-cell:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+/* --- Enterprise Contact Card (@shaban/components/contact-card) --- */
+.tn-contact-card-section {
+  background: #FFFFFF;
+}
+
+.tn-contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #FFFFFF;
+  box-shadow: 0 20px 48px -12px rgba(7, 25, 44, 0.1);
+}
+
+.tn-contact-card-info {
+  padding: clamp(28px, 4vw, 48px);
+}
+
+.tn-contact-card-title {
+  margin: 12px 0 10px;
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+}
+
+.tn-contact-card-desc {
+  margin: 0 0 26px;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #475569;
+  max-width: 52ch;
+}
+
+.tn-contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tn-contact-method {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #F8FAFC;
+  text-decoration: none;
+  color: var(--navy);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms var(--ease-out-ui, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a.tn-contact-method:hover {
+    border-color: rgba(37, 99, 235, 0.4);
+    background: #FFFFFF;
+    transform: translateY(-1px);
+  }
+}
+
+.tn-contact-method-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563EB;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tn-contact-method strong {
+  display: block;
+  font-size: 0.96rem;
+  color: var(--navy);
+}
+
+.tn-contact-method small {
+  display: block;
+  font-size: 0.82rem;
+  color: #64748B;
+}
+
+.tn-contact-card-cta {
+  padding: clamp(28px, 4vw, 48px);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(37, 99, 235, 0.25) 0%, transparent 55%),
+    #07192C;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tn-contact-sla-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: rgba(37, 99, 235, 0.18);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93C5FD;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.tn-sla-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #60A5FA;
+}
+
+.tn-contact-card-cta h3 {
+  margin: 0 0 10px;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.tn-contact-card-cta p {
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #CBD5E1;
+}
+
+.tn-contact-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tn-contact-card-cta .btn-outline-blue {
+  color: #FFFFFF;
+  border-color: rgba(148, 163, 184, 0.45);
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 1080px) {
+  .tn-timeline {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .tn-timeline::before {
+    top: 20px;
+    bottom: 20px;
+    left: 21px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+  .tn-timeline-item {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 960px) {
+  .dual-faq-grid,
+  .tn-contact-card {
+    grid-template-columns: 1fr;
+  }
+  .dual-faq-intro {
+    position: static;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-shiny::after {
+    display: none;
+  }
+  .tn-timeline-marker,
+  .tn-timeline-card,
+  .oem-cloud-cell img,
+  .tn-contact-method {
+    transition: none;
+  }
+  .tn-timeline-item:hover .tn-timeline-marker,
+  .tn-timeline-item:hover .tn-timeline-card,
+  .oem-cloud-cell:hover img,
+  a.tn-contact-method:hover {
     transform: none;
   }
 }

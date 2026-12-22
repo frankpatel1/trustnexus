@@ -226,29 +226,29 @@
     <section class="hero-section home-hero" aria-labelledby="hero-heading">
       <div class="container hero-grid home-hero-grid">
         <div class="hero-content home-hero-content">
-          <p class="hero-eyebrow"><span aria-hidden="true"></span> Facility systems, working as one</p>
-          <h1 id="hero-heading" class="hero-title">
+          <p class="hero-eyebrow hero-entrance" style="--hero-delay: 0ms;"><span aria-hidden="true"></span> Facility systems, working as one</p>
+          <h1 id="hero-heading" class="hero-title hero-entrance" style="--hero-delay: 70ms;">
             One facility.<br>
             <span class="hero-title-accent">Systems in sync.</span>
           </h1>
-          <p class="hero-lead">
+          <p class="hero-lead hero-entrance" style="--hero-delay: 140ms;">
             Security, life safety and IT infrastructure—designed, integrated and supported by one accountable engineering partner.
           </p>
-          <div class="hero-actions home-hero-actions">
-            <a href="contact/" class="btn btn-primary btn-lg">Plan a Site Survey <span aria-hidden="true">→</span></a>
+          <div class="hero-actions home-hero-actions hero-entrance" style="--hero-delay: 210ms;">
+            <a href="contact/" class="btn btn-primary btn-lg btn-shiny">Plan a Site Survey <span aria-hidden="true">→</span></a>
             <a href="track-record/" class="btn btn-outline-blue btn-lg">See Our Track Record</a>
           </div>
-          <p class="hero-proofline">Design <span aria-hidden="true">·</span> Integration <span aria-hidden="true">·</span> Lifecycle support</p>
-          <div class="home-hero-disciplines" aria-label="Integrated engineering disciplines">
-            <span>CCTV &amp; AI</span>
-            <span>Access</span>
-            <span>Life safety</span>
-            <span>Networks</span>
-            <span>Support</span>
+          <p class="hero-proofline hero-entrance" style="--hero-delay: 260ms;">Design <span aria-hidden="true">·</span> Integration <span aria-hidden="true">·</span> Lifecycle support</p>
+          <div class="home-hero-disciplines hero-entrance" style="--hero-delay: 310ms;" aria-label="Integrated engineering disciplines">
+            <span><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> CCTV &amp; AI</span>
+            <span><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Access</span>
+            <span><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg> Life safety</span>
+            <span><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg> Networks</span>
+            <span><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/></svg> Support</span>
           </div>
         </div>
 
-        <div class="hero-visual-card home-hero-visual" data-ui>
+        <div class="hero-visual-card home-hero-visual hero-entrance-visual" data-ui>
           <div class="hero-visual-body home-visual-body">
             <img class="hero-visual-media" src="assets/images/office-facade.jpg" alt="TrustNexus Technologies modern facility" fetchpriority="high">
           </div>
@@ -265,7 +265,7 @@
           </h2>
         </div>
 
-        <div class="pillar-strip-grid">
+        <div class="pillar-strip-grid reveal-on-scroll reveal-stagger">
           <!-- Pillar 01: Zero-Trust Connectivity -->
           <article class="pillar-item" aria-labelledby="pillar-zt-title">
             <div class="pillar-card-header">
@@ -321,11 +321,10 @@
     <section class="numbers-strip-section" aria-label="Key Operational Figures">
       <div class="container">
         <div style="text-align: center; max-width: 680px; margin: 0 auto 36px;">
-          <span class="tech-badge" style="background: rgba(37, 99, 235, 0.12); color: #60A5FA; border-color: rgba(37, 99, 235, 0.3); border-left: 3px solid #60A5FA;">VERIFIED METRICS</span>
           <h2 style="margin-top: 10px; font-size: clamp(1.8rem, 3.2vw, 2.35rem); color: #FFFFFF; font-weight: 700;">Infrastructure at a Glance</h2>
           <p style="color: #94A3B8; font-size: 1rem; margin-top: 8px;">Continuous operational figures and audited SLA milestones across Gujarat and western India.</p>
         </div>
-        <div class="numbers-grid">
+        <div class="numbers-grid reveal-on-scroll reveal-stagger">
           <div class="number-stat-card">
             <span class="number-val" data-counter-target="100" data-counter-suffix="%">100%</span>
             <span class="number-lbl">Subsystem Uptime SLA</span>
@@ -557,7 +556,7 @@
           </p>
         </div>
 
-        <div class="disciplines-bento-grid reveal-on-scroll">
+        <div class="disciplines-bento-grid reveal-on-scroll reveal-stagger">
           <!-- Card 01: Smart CCTV & AI Surveillance (Span 7) -->
           <article class="bento-card bento-col-7" aria-labelledby="bento-cctv-title">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
@@ -710,27 +709,98 @@
     
 
 
-    <!-- SECTION: Interactive Technical FAQ Accordion -->
-    <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading" id="faq">
+    <!-- 4. Engineering Delivery Timeline (21st.dev Timeline Pattern) -->
+    <section class="section-padding tn-timeline-section" id="delivery-timeline" aria-labelledby="timeline-heading">
       <div class="container">
-        <div style="max-width: 760px; margin: 0 auto 36px; text-align: center;">
-          <h2 id="faq-heading" style="color: var(--navy);">Frequently Asked Questions</h2>
-          <p style="font-size: 1rem; color: var(--slate); margin-top: 6px;">
-            Clear answers to common questions about brownfield integrations, response commitments, and AMC 2.0 coverage.
-            Need project-specific guidance? <a class="faq-support-link" href="contact/">Talk to our engineering team.</a>
-          </p>
+        <div class="tn-section-header reveal-on-scroll">
+          <span class="tech-badge">DELIVERY LIFECYCLE</span>
+          <h2 id="timeline-heading" class="tn-section-title">From Site Audit to Lifecycle Uptime</h2>
+          <p class="tn-section-sub">Every facility deployment follows a gated five-stage engineering process with zero handoff gaps.</p>
         </div>
 
-        <div class="home-faq-content-column">
-          <div class="faq-filter-bar home-faq-tabs" role="group" aria-label="Filter frequently asked questions by topic">
-            <button class="faq-category-btn active" type="button" data-filter="all" aria-pressed="true" aria-controls="home-faq-list">All Questions</button>
-            <button class="faq-category-btn" type="button" data-filter="integration" aria-pressed="false" aria-controls="home-faq-list">Systems &amp; Integration</button>
-            <button class="faq-category-btn" type="button" data-filter="support" aria-pressed="false" aria-controls="home-faq-list">Service &amp; SLAs</button>
-            <button class="faq-category-btn" type="button" data-filter="planning" aria-pressed="false" aria-controls="home-faq-list">Planning &amp; Surveys</button>
-            <button class="faq-category-btn" type="button" data-filter="fire-safety" aria-pressed="false" aria-controls="home-faq-list">Fire &amp; Compliance</button>
+        <ol class="tn-timeline reveal-on-scroll reveal-stagger">
+          <li class="tn-timeline-item">
+            <div class="tn-timeline-marker" aria-hidden="true">
+              <svg class="tn-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+            <div class="tn-timeline-card">
+              <span class="tn-timeline-step">STAGE 01</span>
+              <h3>Site Audit &amp; Risk Mapping</h3>
+              <p>On-site inspection of lux levels, conduit pathways, RF coverage, fire zoning, and brownfield asset health.</p>
+            </div>
+          </li>
+
+          <li class="tn-timeline-item">
+            <div class="tn-timeline-marker" aria-hidden="true">
+              <svg class="tn-icon" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <div class="tn-timeline-card">
+              <span class="tn-timeline-step">STAGE 02</span>
+              <h3>CAD, BOQ &amp; Open Architecture</h3>
+              <p>Non-proprietary system topology, PoE++ power budgets, VLAN segmentation, and compliance-ready drawings.</p>
+            </div>
+          </li>
+
+          <li class="tn-timeline-item">
+            <div class="tn-timeline-marker" aria-hidden="true">
+              <svg class="tn-icon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div class="tn-timeline-card">
+              <span class="tn-timeline-step">STAGE 03</span>
+              <h3>Certified Field Installation</h3>
+              <p>Separated ELV and HT containment, armored optical fiber, and UL-listed fire-stop sealing by in-house teams.</p>
+            </div>
+          </li>
+
+          <li class="tn-timeline-item">
+            <div class="tn-timeline-marker" aria-hidden="true">
+              <svg class="tn-icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div class="tn-timeline-card">
+              <span class="tn-timeline-step">STAGE 04</span>
+              <h3>Fluke &amp; Functional Commissioning</h3>
+              <p>Fluke DSX-8000 copper/fiber certification, addressable fire-override verification, and as-built handover.</p>
+            </div>
+          </li>
+
+          <li class="tn-timeline-item">
+            <div class="tn-timeline-marker" aria-hidden="true">
+              <svg class="tn-icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div class="tn-timeline-card">
+              <span class="tn-timeline-step">STAGE 05</span>
+              <h3>AMC 2.0 Lifecycle Uptime</h3>
+              <p>Preventive quarterly sweeps, local Ahmedabad spare pooling, and contractual sub-2-hour emergency dispatch.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION: Dual-Column Interactive Technical FAQ (21st.dev Dual-Column FAQ) -->
+    <section class="section-padding faq-text-reveal-section home-faq-section dual-faq-section" aria-labelledby="faq-heading" id="faq">
+      <div class="container">
+        <div class="dual-faq-grid">
+          <div class="dual-faq-intro reveal-on-scroll">
+            <span class="tech-badge">ENGINEERING FAQS</span>
+            <h2 id="faq-heading" class="dual-faq-title">Frequently Asked Questions</h2>
+            <p class="dual-faq-desc">
+              Clear answers to common questions about brownfield integrations, response commitments, and AMC 2.0 coverage.
+            </p>
+            <div class="faq-filter-bar home-faq-tabs dual-faq-filters" role="group" aria-label="Filter frequently asked questions by topic">
+              <button class="faq-category-btn active" type="button" data-filter="all" aria-pressed="true" aria-controls="home-faq-list">All Questions</button>
+              <button class="faq-category-btn" type="button" data-filter="integration" aria-pressed="false" aria-controls="home-faq-list">Systems &amp; Integration</button>
+              <button class="faq-category-btn" type="button" data-filter="support" aria-pressed="false" aria-controls="home-faq-list">Service &amp; SLAs</button>
+              <button class="faq-category-btn" type="button" data-filter="planning" aria-pressed="false" aria-controls="home-faq-list">Planning &amp; Surveys</button>
+              <button class="faq-category-btn" type="button" data-filter="fire-safety" aria-pressed="false" aria-controls="home-faq-list">Fire &amp; Compliance</button>
+            </div>
+            <p class="dual-faq-support-note">
+              Need project-specific guidance? <a class="faq-support-link" href="contact/">Talk to our engineering team →</a>
+            </p>
           </div>
 
-          <div class="faq-accordion-21st home-faq-list" id="home-faq-list">
+          <div class="home-faq-content-column">
+            <div class="faq-accordion-21st home-faq-list" id="home-faq-list">
           <!-- FAQ 1 -->
           <div class="faq-item-21st active" data-category="integration">
             <button class="faq-trigger-21st" type="button" aria-expanded="true">
@@ -815,203 +885,143 @@
               </div>
             </div>
           </div>
-        </div>
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- 5. Technology Ecosystem & Global OEM Partnerships -->
-    <section class="section-padding-sm" style="position: relative; background: var(--cloud);" aria-labelledby="oem-home-heading">
-      <div class="container text-center">
-        <div style="text-align: center; max-width: 840px; margin: 0 auto;">
-          <h2 id="oem-home-heading" style="font-size: clamp(1.75rem, 3vw, 2.3rem); color: var(--navy); text-align: center;">
-            Technology Ecosystem &amp; Global OEM Partnerships
-          </h2>
-        </div>
-
-        <!-- OEM Partner Logo Grid -->
-        <div class="logo-grid-container" style="margin-top: 28px;" role="group" aria-label="Technology partners">
-          <div class="logo-grid-track">
-            <div class="logo-badge-card" title="Bosch Security & Safety Systems">
-              <img src="assets/images/logos/oem-partners/surveillance/bosch.jpg" alt="Bosch Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Honeywell Building Technologies">
-              <img src="assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Cisco Core Networking">
-              <img src="assets/images/logos/oem-partners/networking-compute/cisco.jpg" alt="Cisco Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Siemens Building Automation">
-              <img src="assets/images/logos/oem-partners/life-safety/siemens.jpg" alt="Siemens Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Hikvision AI Surveillance">
-              <img src="assets/images/logos/oem-partners/surveillance/hikvision.jpg" alt="Hikvision Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Dell Technologies Compute & Storage">
-              <img src="assets/images/logos/oem-partners/networking-compute/dell.jpg" alt="Dell Technologies Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Johnson Controls Access & Fire">
-              <img src="assets/images/logos/oem-partners/life-safety/johnson-controls.jpg" alt="Johnson Controls Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="HPE Enterprise Servers">
-              <img src="assets/images/logos/oem-partners/networking-compute/hpe.jpg" alt="HPE Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Lenovo Enterprise Compute &amp; Storage">
-              <img src="assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Dahua AIoT Surveillance">
-              <img src="assets/images/logos/oem-partners/surveillance/dahua.jpg" alt="Dahua Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="CommScope High-Speed Cabling">
-              <img src="assets/images/logos/oem-partners/networking-compute/commscope.jpg" alt="CommScope Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Ravel Addressable Fire Panels">
-              <img src="assets/images/logos/oem-partners/life-safety/ravel.jpg" alt="Ravel Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Pelco Hazchem Cameras">
-              <img src="assets/images/logos/oem-partners/surveillance/pelco.jpg" alt="Pelco Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="D-Link PoE+ Distribution">
-              <img src="assets/images/logos/oem-partners/networking-compute/d-link.jpg" alt="D-Link Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Agni Clean-Agent Gas Suppression">
-              <img src="assets/images/logos/oem-partners/life-safety/agni.jpg" alt="Agni Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Spectra Enterprise Access Control">
-              <img src="assets/images/logos/oem-partners/access-control/spectra.jpg" alt="Spectra Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="eSSL Biometrics & Turnstiles">
-              <img src="assets/images/logos/oem-partners/access-control/essl.jpg" alt="eSSL Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="CP Plus Commercial Surveillance">
-              <img src="assets/images/logos/oem-partners/surveillance/cp-plus.jpg" alt="CP Plus Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Schneider Electric Critical Power">
-              <img src="assets/images/logos/oem-partners/networking-compute/schneider.jpg" alt="Schneider Electric Logo" loading="lazy">
-            </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- 6. Industry Track Record & Client Credibility -->
-    <section class="section-padding-sm home-industries-section" style="background: #FFFFFF;" aria-labelledby="industries-heading" id="industries">
+    <!-- 5. Technology Ecosystem & Global OEM Partnerships (21st.dev Logo Cloud 2) -->
+    <section class="section-padding oem-cloud-section" aria-labelledby="oem-home-heading">
       <div class="container">
-        <div style="text-align: center; max-width: 840px; margin: 0 auto;">
-          <span class="tech-badge">INDUSTRIES WE SERVE</span>
-          <h2 id="industries-heading" style="font-size: clamp(1.75rem, 3vw, 2.3rem); color: var(--navy);">
-            Industry Track Record &amp; Client Credibility
+        <div class="oem-cloud-header reveal-on-scroll">
+          <span class="tech-badge">OEM ECOSYSTEM</span>
+          <h2 id="oem-home-heading" class="tn-section-title">
+            Technology Ecosystem &amp; Global OEM Partnerships
           </h2>
-          <p style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-top: 8px; letter-spacing: -0.01em;">
-            Trusted Infrastructure. Proven Performance. Long-Term Partnerships.
+          <p class="tn-section-sub">
+            Certified, non-proprietary integration across Tier-1 surveillance, life-safety, access control, and enterprise networking manufacturers.
           </p>
         </div>
 
-        <div class="home-industry-grid reveal-on-scroll" role="list" aria-label="Industries served">
-          <a class="home-industry-card" href="track-record/#industry-energy">
-            <span class="home-industry-card__label">01 / ENERGY</span>
-            <h3>Energy &amp; Chemicals</h3>
-            <p>Explore deployments across refining, petrochemicals, and chemical manufacturing.</p>
-            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-industry-card" href="track-record/#industry-pharma">
-            <span class="home-industry-card__label">02 / LIFE SCIENCES</span>
-            <h3>Pharma &amp; Life Sciences</h3>
-            <p>See infrastructure designed for cleanrooms, API plants, and regulated environments.</p>
-            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-industry-card" href="track-record/#industry-enterprise">
-            <span class="home-industry-card__label">03 / ENTERPRISE</span>
-            <h3>Enterprise &amp; Financial Services</h3>
-            <p>Review connected campus and secure financial-operations deployments.</p>
-            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-industry-card" href="track-record/#industry-government">
-            <span class="home-industry-card__label">04 / PUBLIC SECTOR</span>
-            <h3>Government &amp; Institutions</h3>
-            <p>Explore public-sector and institutional infrastructure references.</p>
-            <span class="home-industry-card__link">View sector references <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-
-        <!-- Client Logo Grid -->
-        <div class="logo-grid-container" style="margin-top: 32px;" role="group" aria-label="Selected client organizations">
-          <div class="logo-grid-track">
-            <div class="logo-badge-card" title="Indian Oil Corporation Limited (IOCL)">
-              <img src="assets/images/logos/clients-track-record/energy-chemicals/iocl.jpg" alt="IOCL Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="ONGC Petro additions Limited (OPaL)">
-              <img src="assets/images/logos/clients-track-record/energy-chemicals/opal.jpg" alt="OPaL Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Tata Consultancy Services (TCS)">
-              <img src="assets/images/logos/clients-track-record/enterprise-it-finance/tcs.jpg" alt="TCS Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Mastercard Global Financial Services">
-              <img src="assets/images/logos/clients-track-record/enterprise-it-finance/mastercard.jpg" alt="Mastercard Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Axaj Pharma Cleanrooms">
-              <img src="assets/images/logos/clients-track-record/pharma-cleanrooms/axaj-pharma.jpg" alt="Axaj Pharma Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Sigma Life Science Diagnostics">
-              <img src="assets/images/logos/clients-track-record/pharma-cleanrooms/sigma-lifescience.jpg" alt="Sigma Life Science Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Bodal Chemicals Limited">
-              <img src="assets/images/logos/clients-track-record/energy-chemicals/bodal.jpg" alt="Bodal Chemicals Logo" loading="lazy">
-            </div>
-            <div class="logo-badge-card" title="Gujarat Pollution Control Board (GPCB)">
-              <img src="assets/images/logos/clients-track-record/government-institutions/gpcb.jpg" alt="GPCB Logo" loading="lazy">
-            </div>
+        <!-- Bordered Logo Cloud 2 Grid -->
+        <div class="oem-logo-cloud-2 reveal-on-scroll" role="group" aria-label="Technology partners">
+          <div class="oem-cloud-cell" title="Bosch Security & Safety Systems">
+            <img src="assets/images/logos/oem-partners/surveillance/bosch.jpg" alt="Bosch" loading="lazy">
           </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="section-padding home-insights-section" aria-labelledby="home-insights-heading" id="insights">
-      <div class="container">
-        <div class="home-content-heading">
-          <span class="tech-badge">BLOGS &amp; INSIGHTS</span>
-          <h2 id="home-insights-heading">Explore our engineering resources</h2>
-          <p>Start with TrustNexus resources on converged architecture, engineering governance, and field experience.</p>
-        </div>
-
-        <div class="home-insight-grid reveal-on-scroll">
-          <a class="home-insight-card" href="overview/">
-            <span class="home-insight-card__label">ARCHITECTURE</span>
-            <h3>How a facility’s systems work as one</h3>
-            <p>Explore the connected layers behind security, life safety, access control, and facility networks.</p>
-            <span class="home-insight-card__link">Explore the architecture <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-insight-card" href="engineering-governance/">
-            <span class="home-insight-card__label">ENGINEERING GOVERNANCE</span>
-            <h3>From design through handover</h3>
-            <p>Review the principles that guide planning, installation, testing, commissioning, and maintenance.</p>
-            <span class="home-insight-card__link">Read the governance policy <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-insight-card" href="track-record/">
-            <span class="home-insight-card__label">FIELD EXPERIENCE</span>
-            <h3>Engineering across real facility environments</h3>
-            <p>See selected deployments and sector-relevant engineering deliverables from the TrustNexus track record.</p>
-            <span class="home-insight-card__link">Explore the track record <span aria-hidden="true">→</span></span>
-          </a>
+          <div class="oem-cloud-cell" title="Honeywell Building Technologies">
+            <img src="assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Cisco Core Networking">
+            <img src="assets/images/logos/oem-partners/networking-compute/cisco.jpg" alt="Cisco" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Siemens Building Automation">
+            <img src="assets/images/logos/oem-partners/life-safety/siemens.jpg" alt="Siemens" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Hikvision AI Surveillance">
+            <img src="assets/images/logos/oem-partners/surveillance/hikvision.jpg" alt="Hikvision" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Dell Technologies Compute & Storage">
+            <img src="assets/images/logos/oem-partners/networking-compute/dell.jpg" alt="Dell Technologies" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Johnson Controls Access & Fire">
+            <img src="assets/images/logos/oem-partners/life-safety/johnson-controls.jpg" alt="Johnson Controls" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="HPE Enterprise Servers">
+            <img src="assets/images/logos/oem-partners/networking-compute/hpe.jpg" alt="HPE" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Lenovo Enterprise Compute &amp; Storage">
+            <img src="assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Dahua AIoT Surveillance">
+            <img src="assets/images/logos/oem-partners/surveillance/dahua.jpg" alt="Dahua" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="CommScope High-Speed Cabling">
+            <img src="assets/images/logos/oem-partners/networking-compute/commscope.jpg" alt="CommScope" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Ravel Addressable Fire Panels">
+            <img src="assets/images/logos/oem-partners/life-safety/ravel.jpg" alt="Ravel" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Pelco Hazchem Cameras">
+            <img src="assets/images/logos/oem-partners/surveillance/pelco.jpg" alt="Pelco" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="D-Link PoE+ Distribution">
+            <img src="assets/images/logos/oem-partners/networking-compute/d-link.jpg" alt="D-Link" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Agni Clean-Agent Gas Suppression">
+            <img src="assets/images/logos/oem-partners/life-safety/agni.jpg" alt="Agni" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Spectra Enterprise Access Control">
+            <img src="assets/images/logos/oem-partners/access-control/spectra.jpg" alt="Spectra" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="eSSL Biometrics & Turnstiles">
+            <img src="assets/images/logos/oem-partners/access-control/essl.jpg" alt="eSSL" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="CP Plus Commercial Surveillance">
+            <img src="assets/images/logos/oem-partners/surveillance/cp-plus.jpg" alt="CP Plus" loading="lazy">
+          </div>
+          <div class="oem-cloud-cell" title="Schneider Electric Critical Power">
+            <img src="assets/images/logos/oem-partners/networking-compute/schneider.jpg" alt="Schneider Electric" loading="lazy">
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section-padding home-careers-section" aria-labelledby="home-careers-heading" id="careers">
+    <!-- 6. Enterprise Contact Card (21st.dev Contact Card Pattern) -->
+    <section class="section-padding tn-contact-card-section" id="contact-card" aria-labelledby="contact-card-heading">
       <div class="container">
-        <div class="home-careers-panel reveal-on-scroll">
-          <div class="home-careers-copy">
-            <span class="tech-badge">CAREERS</span>
-            <h2 id="home-careers-heading">Help build facilities that work as one.</h2>
-            <p>Interested in connected infrastructure, engineering, or lifecycle support? Introduce yourself to our team and ask about potential opportunities.</p>
+        <div class="tn-contact-card reveal-on-scroll">
+          <div class="tn-contact-card-info">
+            <span class="tech-badge">DIRECT ENGINEERING DESK</span>
+            <h2 id="contact-card-heading" class="tn-contact-card-title">Ready to Synchronize Your Facility?</h2>
+            <p class="tn-contact-card-desc">
+              Speak directly with our Ahmedabad engineering team for site surveys, brownfield audits, or AMC 2.0 SLA coverage.
+            </p>
+
+            <div class="tn-contact-methods">
+              <a href="tel:+919104801116" class="tn-contact-method">
+                <span class="tn-contact-method-icon" aria-hidden="true">
+                  <svg class="tn-icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span>
+                  <strong>+91 91048 01116</strong>
+                  <small>Direct Engineering &amp; SLA Desk</small>
+                </span>
+              </a>
+
+              <a href="mailto:info@trustnexustechnologies.com" class="tn-contact-method">
+                <span class="tn-contact-method-icon" aria-hidden="true">
+                  <svg class="tn-icon" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span>
+                  <strong>info@trustnexustechnologies.com</strong>
+                  <small>BOQ, Surveys &amp; Technical Proposals</small>
+                </span>
+              </a>
+
+              <div class="tn-contact-method">
+                <span class="tn-contact-method-icon" aria-hidden="true">
+                  <svg class="tn-icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>
+                  <strong>Ahmedabad HQ · Gujarat</strong>
+                  <small>114, Shree Tapasvi Icon, Hathijan Circle, SP Ring Road</small>
+                </span>
+              </div>
+            </div>
           </div>
-          <a class="btn btn-primary btn-lg home-careers-cta" href="mailto:info@trustnexustechnologies.com?subject=Career%20enquiry%20-%20TrustNexus">
-            Start a career conversation <span aria-hidden="true">→</span>
-          </a>
+
+          <div class="tn-contact-card-cta">
+            <div class="tn-contact-sla-pill">
+              <span class="tn-sla-dot" aria-hidden="true"></span>
+              <span>&lt; 2h On-Site SLA in Ahmedabad</span>
+            </div>
+            <h3>Book an Engineering Site Survey</h3>
+            <p>Receive a structured ELV risk assessment, fiber/network topology review, and compliance roadmap.</p>
+            <div class="tn-contact-cta-actions">
+              <a href="contact/" class="btn btn-primary btn-lg btn-shiny">Plan a Site Survey <span aria-hidden="true">→</span></a>
+              <a href="oem-categories/" class="btn btn-outline-blue btn-lg">Explore OEM Stack</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1067,9 +1077,6 @@
               <li><a href="track-record/">Track Record</a></li>
               <li><a href="leadership/">Leadership</a></li>
               <li><a href="engineering-governance/">Engineering Governance</a></li>
-              <li><a href="#industries">Industries</a></li>
-              <li><a href="#insights">Blogs &amp; Insights</a></li>
-              <li><a href="#careers">Careers</a></li>
             </ul>
           </nav>
 

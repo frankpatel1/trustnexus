@@ -15,7 +15,7 @@
 - Navy: `#07192C`
 - Text: `#0F172A`
 - Surfaces: `#FFFFFF` and `#F8FAFC`
-- Typography: Manrope
+- Typography: DM Sans
 
 ## Component patterns
 
