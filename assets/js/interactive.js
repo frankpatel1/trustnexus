@@ -347,14 +347,14 @@
       const data = amcData[nodeId];
       amcDetailContent.innerHTML = `
         <span class="tech-badge" style="margin-bottom: 12px;">${data.badge}</span>
-        <h3 style="font-family: var(--font-heading); font-size: 1.45rem; color: var(--navy); margin-bottom: 8px;">${data.title}</h3>
-        <p style="font-size: 0.96rem; line-height: 1.6; color: var(--slate); margin-bottom: 20px;">${data.desc}</p>
-        <div style="border-top: 1px solid var(--border-light); padding-top: 16px;">
-          <h5 style="font-family: var(--font-heading); font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 12px;">Key Engineering Commitments:</h5>
+        <h3 style="font-family: var(--font-heading); font-size: var(--text-2xl); color: var(--sx-ink); margin-bottom: 8px;">${data.title}</h3>
+        <p style="font-size: var(--text-base); line-height: 1.6; color: var(--sx-ink-muted); margin-bottom: 20px;">${data.desc}</p>
+        <div style="border-top: 1px solid var(--sx-border); padding-top: 16px;">
+          <h4 style="font-family: var(--font-heading); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.05em; color: var(--sx-ink); margin-bottom: 12px;">Key Engineering Commitments:</h4>
           ${data.points.map(pt => `
             <div class="amc-feature-item">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span style="font-size: 0.9rem; color: var(--navy); font-weight: 500;">${pt}</span>
+              <span style="font-size: var(--text-sm); color: var(--sx-ink); font-weight: 500;">${pt}</span>
             </div>
           `).join('')}
         </div>

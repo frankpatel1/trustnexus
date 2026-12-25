@@ -13,8 +13,13 @@
   <meta property="og:url" content="https://trustnexus.in/oem-categories/">
   <meta property="og:image" content="https://trustnexus.in/assets/images/logo.png">
 
-  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="../assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/synnax-theme.css">
 
     <!-- FAQPage Structured Data (Schema.org / JSON-LD) -->
   <script type="application/ld+json">
@@ -350,19 +355,19 @@
             <div class="dropdown-menu solutions-dropdown" role="menu">
               <a href="../solutions/" class="dropdown-link" role="menuitem"><span class="dropdown-title">All Solutions</span><span class="dropdown-desc">Explore all five system disciplines</span></a>
               <a href="../solutions/smart-cctv-ai/" class="dropdown-link" role="menuitem">
-                <span class="dropdown-title">&#9656; Smart CCTV &amp; AI</span>
+                <span class="dropdown-title">Smart CCTV &amp; AI</span>
               </a>
               <a href="../solutions/access-control/" class="dropdown-link" role="menuitem">
-                <span class="dropdown-title">&#9656; Access Control</span>
+                <span class="dropdown-title">Access Control</span>
               </a>
               <a href="../solutions/fire-life-safety/" class="dropdown-link" role="menuitem">
-                <span class="dropdown-title">&#9656; Fire &amp; Life Safety</span>
+                <span class="dropdown-title">Fire &amp; Life Safety</span>
               </a>
               <a href="../solutions/network-it-infra/" class="dropdown-link" role="menuitem">
-                <span class="dropdown-title">&#9656; Network &amp; IT Infra</span>
+                <span class="dropdown-title">Network &amp; IT Infra</span>
               </a>
               <a href="../solutions/amc-2-0/" class="dropdown-link" role="menuitem">
-                <span class="dropdown-title">&#9656; AMC 2.0 Support</span>
+                <span class="dropdown-title">AMC 2.0 Support</span>
               </a>
             </div>
           </li>
@@ -510,7 +515,9 @@
               <span class="oem-brand-item" title="Dahua"><img src="../assets/images/logos/oem-partners/surveillance/dahua.jpg" alt="Dahua Logo" loading="lazy"></span>
               <span class="oem-brand-item" title="Pelco"><img src="../assets/images/logos/oem-partners/surveillance/pelco.jpg" alt="Pelco Logo" loading="lazy"></span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>H.265+ Smart Codec saving 65% bandwidth &amp; storage</span>
@@ -524,6 +531,7 @@
                 <span>ONVIF Profile S, G, and T open-standard compliance</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
               <a href="../solutions/smart-cctv-ai/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
@@ -548,7 +556,9 @@
               <span class="oem-brand-item" title="Honeywell Pro-Watch"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
               <span class="oem-tag-text">HID Global</span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>0.7s throughput per employee via structured 3D light</span>
@@ -562,6 +572,7 @@
                 <span>Failsafe fire alarm relay interlock for immediate egress</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
               <a href="../solutions/access-control/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
@@ -586,7 +597,9 @@
               <span class="oem-brand-item" title="Agni"><img src="../assets/images/logos/oem-partners/life-safety/agni.jpg" alt="Agni Logo" loading="lazy"></span>
               <span class="oem-brand-item" title="Ravel"><img src="../assets/images/logos/oem-partners/life-safety/ravel.jpg" alt="Ravel Logo" loading="lazy"></span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>Sub-second early warning aspirating smoke detection</span>
@@ -600,6 +613,7 @@
                 <span>Full NFPA 72 &amp; National Building Code (NBC) compliance</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: 3 to 5 Years</span>
               <a href="../solutions/fire-life-safety/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
@@ -627,7 +641,9 @@
               <span class="oem-brand-item" title="HPE"><img src="../assets/images/logos/oem-partners/networking-compute/hpe.jpg" alt="HPE Logo" loading="lazy"></span>
               <span class="oem-brand-item" title="Lenovo"><img src="../assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo Logo" loading="lazy"></span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>25-year manufacturer system pass-through warranty</span>
@@ -641,6 +657,7 @@
                 <span>IEEE 802.3bt Type 4 PoE delivering up to 90W per port</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: Up to 25 Years</span>
               <a href="../solutions/network-it-infra/" style="color: var(--blue-deep); font-weight: 700;">View Specs →</a>
@@ -665,7 +682,9 @@
               <span class="oem-brand-item" title="Honeywell Morley"><img src="../assets/images/logos/oem-partners/surveillance/honeywell.jpg" alt="Honeywell Logo" loading="lazy"></span>
               <span class="oem-brand-item" title="Siemens"><img src="../assets/images/logos/oem-partners/life-safety/siemens.jpg" alt="Siemens Logo" loading="lazy"></span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>Clear voice intelligibility (STI &gt; 0.55) across industrial noisy zones</span>
@@ -679,6 +698,7 @@
                 <span>IP-networked digital amplifier banks with N+1 standby backup</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: 3 Years</span>
               <a href="../contact/" style="color: var(--blue-deep); font-weight: 700;">Request Audit →</a>
@@ -704,7 +724,9 @@
               <span class="oem-brand-item" title="Dell EMC Servers"><img src="../assets/images/logos/oem-partners/networking-compute/dell.jpg" alt="Dell Logo" loading="lazy"></span>
               <span class="oem-brand-item" title="Lenovo ThinkSystem"><img src="../assets/images/logos/oem-partners/networking-compute/lenovo.jpg" alt="Lenovo Logo" loading="lazy"></span>
             </div>
-            <ul class="oem-specs-list">
+            <details class="oem-specs-details">
+              <summary class="oem-specs-toggle">Technical specifications</summary>
+              <ul class="oem-specs-list">
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 <span>Zero-latency event correlation and automated standard operating procedures</span>
@@ -718,6 +740,7 @@
                 <span>BACnet, Modbus, and OPC Unified Architecture gateway drivers</span>
               </li>
             </ul>
+            </details>
             <div class="oem-card-footer">
               <span style="color: var(--slate);">Warranty: Software SLA</span>
               <a href="../solutions/amc-2-0/" style="color: var(--blue-deep); font-weight: 700;">Explore Support →</a>
@@ -730,7 +753,7 @@
     </section>
 
     <!-- Vendor-Neutral Comparison Section -->
-    <section class="section-padding" style="background: #FFFFFF;">
+    <section class="section-padding">
       <div class="container">
         
         <div class="text-center" style="max-width: 760px; margin: 0 auto;">
@@ -845,114 +868,6 @@
       </div>
     </section>
 
-            <!-- SECTION: Interactive Technical FAQ Accordion -->
-    <section class="section-padding faq-text-reveal-section home-faq-section" style="background: #FFFFFF;" aria-labelledby="faq-heading" id="faq">
-      <div class="container">
-        <div style="max-width: 760px; margin: 0 auto 36px; text-align: center;">
-          <h2 id="faq-heading" style="color: var(--navy);">Frequently Asked Questions</h2>
-          <p style="font-size: 1rem; color: var(--slate); margin-top: 6px;">
-            Answers on authorized OEM partnerships, warranty authenticity, multi-brand interoperability, and RMA handling.
-          </p>
-        </div>
-
-        <div class="home-faq-content-column">
-          <div class="faq-filter-bar home-faq-tabs" role="group" aria-label="Filter frequently asked questions by topic">
-            <button class="faq-category-btn active" type="button" data-filter="all" aria-pressed="true" aria-controls="home-faq-list">All Questions</button>
-            <button class="faq-category-btn" type="button" data-filter="integration" aria-pressed="false" aria-controls="home-faq-list">Systems &amp; Integration</button>
-            <button class="faq-category-btn" type="button" data-filter="support" aria-pressed="false" aria-controls="home-faq-list">Service &amp; SLAs</button>
-            <button class="faq-category-btn" type="button" data-filter="planning" aria-pressed="false" aria-controls="home-faq-list">Planning &amp; Surveys</button>
-          </div>
-
-          <div class="faq-accordion-21st home-faq-list" id="home-faq-list">
-          <!-- FAQ 1 -->
-          <div class="faq-item-21st active" data-category="integration">
-            <button class="faq-trigger-21st" type="button" aria-expanded="true">
-              <span>Which OEM brands and product categories does TrustNexus supply and integrate?</span>
-              <div class="faq-icon-wrapper" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
-              </div>
-            </button>
-            <div class="faq-content-21st">
-              <div class="faq-content-inner">
-                <p>
-                  We integrate tier-one OEMs across five categories: <strong>Surveillance</strong> (Bosch, Honeywell, Hikvision, Pelco), <strong>Access</strong> (Honeywell, Spectra, eSSL), <strong>Fire &amp; Life Safety</strong> (Siemens, Johnson Controls, Ravel, Agni), and <strong>Networking/Compute</strong> (Cisco, Dell, HPE, Lenovo, CommScope, Schneider).
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 2 -->
-          <div class="faq-item-21st" data-category="integration">
-            <button class="faq-trigger-21st" type="button" aria-expanded="false">
-              <span>Are all supplied products genuine, OEM-authorized, and warranty-backed?</span>
-              <div class="faq-icon-wrapper" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
-              </div>
-            </button>
-            <div class="faq-content-21st">
-              <div class="faq-content-inner">
-                <p>
-                  <strong>Yes.</strong> Every unit is sourced through authorized Indian distribution channels with verifiable serial numbers, valid GST invoicing, and full manufacturer warranty coverage.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 3 -->
-          <div class="faq-item-21st" data-category="planning">
-            <button class="faq-trigger-21st" type="button" aria-expanded="false">
-              <span>How do you select the right OEM tier for a facility’s budget and compliance needs?</span>
-              <div class="faq-icon-wrapper" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
-              </div>
-            </button>
-            <div class="faq-content-21st">
-              <div class="faq-content-inner">
-                <p>
-                  We match OEM tiers to your operational risk and audit requirements—for example, UL/EN-certified life safety and NDA-compliant cameras for pharma/BFSI, or cost-optimized enterprise models for warehousing.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 4 -->
-          <div class="faq-item-21st" data-category="integration">
-            <button class="faq-trigger-21st" type="button" aria-expanded="false">
-              <span>Can you mix multiple OEM brands within one unified VMS or access platform?</span>
-              <div class="faq-icon-wrapper" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
-              </div>
-            </button>
-            <div class="faq-content-21st">
-              <div class="faq-content-inner">
-                <p>
-                  Yes. By building on open <strong>ONVIF Profile S/G/T</strong> and <strong>OSDP v2</strong> standards, we unify best-of-breed cameras, controllers, and sensors under one management interface.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 5 -->
-          <div class="faq-item-21st" data-category="support">
-            <button class="faq-trigger-21st" type="button" aria-expanded="false">
-              <span>How are OEM RMAs and warranty replacements handled under AMC 2.0?</span>
-              <div class="faq-icon-wrapper" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>
-              </div>
-            </button>
-            <div class="faq-content-21st">
-              <div class="faq-content-inner">
-                <p>
-                  TrustNexus manages the entire RMA process end-to-end and deploys local standby spares from our Ahmedabad depot immediately so your facility never waits weeks for an OEM replacement.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
-
         <!-- Closing Call to Action Band -->
     <section class="section-padding-sm" style="background: var(--navy); color: #FFFFFF; text-align: center;">
       <div class="container" style="max-width: 800px;">
@@ -976,6 +891,62 @@
         <p style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--blue); margin: 0; letter-spacing: 0.04em;">
           TrustNexus Technologies • Connecting Trust. Powering Tomorrow.
         </p>
+      </div>
+    </section>
+    <!-- Hex FAQ Section (21st.dev hex.tech/14-section) -->
+    <section class="section-padding hex-faq-section" id="faq" aria-labelledby="hex-faq-heading">
+      <div class="container">
+        <div class="hex-faq-container">
+          <h2 id="hex-faq-heading" class="hex-faq-title">FAQ</h2>
+          <div class="hex-faq-list" role="list">
+          <div class="hex-faq-item" data-hex-index="0">
+            <button class="hex-faq-trigger" type="button" aria-expanded="false" aria-controls="hex-ans-0">
+              <span>How do you prevent vendor lock-in across our facility infrastructure?</span>
+              <svg class="hex-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="hex-faq-panel" id="hex-ans-0" hidden>
+              <p>We mandate open industry protocols—ONVIF Profile S/G/T for video, OSDP v2 for access readers, BACnet/IP &amp; MQTT for building automation, and IEEE 802.3bt PoE++—so you never depend on proprietary black boxes.</p>
+            </div>
+          </div>
+          <div class="hex-faq-item" data-hex-index="1">
+            <button class="hex-faq-trigger" type="button" aria-expanded="false" aria-controls="hex-ans-1">
+              <span>Do all OEM products carry full manufacturer-direct warranties?</span>
+              <svg class="hex-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="hex-faq-panel" id="hex-ans-1" hidden>
+              <p>Yes. As authorized integrators, every camera, server, switch, fire panel, and CommScope cabling channel carries full manufacturer-direct warranty backed by serial-number registration.</p>
+            </div>
+          </div>
+          <div class="hex-faq-item" data-hex-index="2">
+            <button class="hex-faq-trigger" type="button" aria-expanded="false" aria-controls="hex-ans-2">
+              <span>Can you integrate Tier-1 brands across different disciplines on one backbone?</span>
+              <svg class="hex-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="hex-faq-panel" id="hex-ans-2" hidden>
+              <p>Yes. A typical TrustNexus site seamlessly runs Cisco or HPE core switching, Hikvision or Bosch AI surveillance, Spectra/eSSL/HID access, and Siemens or Johnson Controls fire safety on one unified network.</p>
+            </div>
+          </div>
+          <div class="hex-faq-item" data-hex-index="3">
+            <button class="hex-faq-trigger" type="button" aria-expanded="false" aria-controls="hex-ans-3">
+              <span>How do you ensure long-term spare parts availability?</span>
+              <svg class="hex-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="hex-faq-panel" id="hex-ans-3" hidden>
+              <p>We select enterprise product lines with committed 5–7 year OEM lifecycle roadmaps and stock critical replacement modules in our Ahmedabad spare pool.</p>
+            </div>
+          </div>
+          <div class="hex-faq-item" data-hex-index="4">
+            <button class="hex-faq-trigger" type="button" aria-expanded="false" aria-controls="hex-ans-4">
+              <span>Can we audit OEM datasheets and compliance certificates before ordering?</span>
+              <svg class="hex-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="hex-faq-panel" id="hex-ans-4" hidden>
+              <p>Yes. Every BOQ package includes full OEM datasheets, UL/EN-54/ATEX/ONVIF certifications, and warranty terms for your procurement and technical committee sign-off.</p>
+            </div>
+          </div>
+          </div>
+          <p class="hex-faq-footer">Can't find your answer here? <a href="../contact/">Get in touch.</a></p>
+        </div>
       </div>
     </section>
 
@@ -1027,7 +998,7 @@
             <div class="pushpin-footer__contact-line"><a href="tel:+919104801116">+91 91048 01116</a></div>
             <div class="pushpin-footer__contact-line">
               <a href="mailto:info@trustnexustechnologies.com">info@trustnexustechnologies.com</a>
-              <button class="pushpin-footer__copy" type="button" data-copy-email="info@trustnexustechnologies.com" aria-label="Copy contact email">Copy</button>
+              <button class="pushpin-footer__copy" type="button" data-copy-email="info@trustnexustechnologies.com" aria-label="Copy contact email"><svg class="tn-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg><span>Copy</span></button>
             </div>
             <p class="pushpin-footer__feedback" data-footer-feedback role="status" aria-live="polite"></p>
             <nav class="pushpin-footer__socials" aria-label="Social media">
@@ -1094,5 +1065,6 @@
       });
     }
   </script>
+  <script src="../assets/js/synnax-motion.js"></script>
 </body>
 </html>

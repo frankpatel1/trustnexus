@@ -43,15 +43,12 @@ The website highlights:
 ## 📂 Project Structure
 
 ```text
-MY-Website-/
-│
-├── .github/
-│   └── workflows/
+trustnexus/
 │
 ├── assets/
-│   ├── css/
-│   ├── js/
-│   └── images/
+│   ├── css/                # Base styles & Synnax theme tokens
+│   ├── js/                 # Interactive components, motion, and nav
+│   └── images/             # Optimized site imagery, logos & SVG favicon
 │
 ├── contact/
 ├── engineering-governance/
@@ -60,12 +57,17 @@ MY-Website-/
 ├── overview/
 ├── privacy/
 ├── solutions/
+│   ├── access-control/
+│   ├── amc-2-0/
+│   ├── fire-life-safety/
+│   ├── network-it-infra/
+│   └── smart-cctv-ai/
 ├── terms/
 ├── track-record/
 ├── why-us/
 │
 ├── index.html
-├── server.js
+├── server.js               # Zero-dep Node server (ETag, Cache-Control, security headers)
 ├── package.json
 ├── package-lock.json
 ├── robots.txt

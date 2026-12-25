@@ -8,14 +8,15 @@
 - Color mode: light
 - Density: comfortable
 
-## Design tokens
+## Design tokens (Synnax AI-Native Theme)
 
-- Primary blue: `#2563EB`
-- Secondary orange: `#C2410C`
-- Navy: `#07192C`
-- Text: `#0F172A`
-- Surfaces: `#FFFFFF` and `#F8FAFC`
-- Typography: DM Sans
+- Canvas: `#FAFAF8` / `#F4F4F1`
+- Surface: `#FFFFFF`
+- Ink: `#09090B` / `#52525B`
+- Accent gradient: `#FF5E3A` -> `#FF3B6B` -> `#F59E0B`
+- Engineering blue: `#2563EB`
+- Dark showcase surface: `#09090B`
+- Typography: Plus Jakarta Sans & JetBrains Mono
 
 ## Component patterns
 

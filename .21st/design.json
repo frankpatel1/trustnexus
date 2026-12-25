@@ -16,16 +16,22 @@
   "design": {
     "colorMode": "light",
     "colors": {
-      "primary": "#2563EB",
-      "secondary": "#C2410C",
-      "background": "#FFFFFF",
-      "surface": "#F8FAFC",
-      "text": "#0F172A",
-      "navy": "#07192C"
+      "primary": "#09090B",
+      "secondary": "#FF5E3A",
+      "accent": "#FF3B6B",
+      "amber": "#F59E0B",
+      "blue": "#2563EB",
+      "background": "#FAFAF8",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#F4F4F1",
+      "text": "#09090B",
+      "textSecondary": "#52525B",
+      "darkSurface": "#09090B"
     },
     "typography": {
-      "body": "DM Sans",
-      "heading": "DM Sans"
+      "body": "Plus Jakarta Sans",
+      "heading": "Plus Jakarta Sans",
+      "mono": "JetBrains Mono"
     },
     "spacing": {},
     "radius": {},

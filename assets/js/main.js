@@ -23,7 +23,7 @@
     }
 
     if (backToTopBtn) {
-      if (scrollY > 400) {
+      if (scrollY > 1400) {
         backToTopBtn.classList.add('is-visible');
       } else {
         backToTopBtn.classList.remove('is-visible');
